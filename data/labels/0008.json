@@ -1,0 +1,107 @@
+{
+  "n": 8,
+  "file": "0008_multi_item_sentence.eml",
+  "message_id": "<0008.339643129@mail.hisaragro.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T09:24:50+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": "PO-6793",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "1 nos Netgear Nighthawk RAX50 Wi-Fi 6 router",
+        "description_as_written": "Netgear Nighthawk RAX50 Wi-Fi 6 router",
+        "quantity": "1",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "50 units of Kingston DDR4 8GB laptop memory",
+        "description_as_written": "Kingston DDR4 8GB laptop memory",
+        "quantity": "50",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "1 Dell T150 16GB server",
+        "description_as_written": "Dell T150 16GB server",
+        "quantity": "1",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 32GB SODIMM memory 2 nos.",
+        "description_as_written": "Crucial DDR5 32GB SODIMM memory",
+        "quantity": "2",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "RAX50",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-L",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-T150",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

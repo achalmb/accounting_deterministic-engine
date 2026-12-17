@@ -1,0 +1,107 @@
+{
+  "n": 34,
+  "file": "0034_typos.eml",
+  "message_id": "<0034.735323297@mail.chdanalytics.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T11:34:42+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C008",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Chandigarh Analytics Pvt Ltd",
+    "customer_gstin": null,
+    "customer_po_number": "A-6080",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "2 units dev machien",
+        "description_as_written": "dev machien",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "100 nos 32 GB DDR5 4800 MHz desktop RAM Crucial",
+        "description_as_written": "32 GB DDR5 4800 MHz desktop RAM Crucial",
+        "quantity": "100",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "10 nos. HP Pro Tower 400 G9 oCre i5 16 GB 512GB desktop",
+        "description_as_written": "HP Pro Tower 400 G9 oCre i5 16 GB 512GB desktop",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "12 nos. TP-Link 8 port gigabit desktop switch TL-SG1008D",
+        "description_as_written": "TP-Link 8 port gigabit desktop switch TL-SG1008D",
+        "quantity": "12",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "T14G4-I7-32-1TB",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-D",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1008D",
+      "qty": "12",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

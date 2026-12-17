@@ -1,0 +1,87 @@
+{
+  "n": 79,
+  "file": "0079_multi_item_sentence.eml",
+  "message_id": "<0079.592265554@mail.delhiinfra.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T15:57:36+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": "PO-2391",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "ThinkPad T14 Gen 4 laptop i7 32GB RAM 1TB SSD 10 nos.",
+        "description_as_written": "ThinkPad T14 Gen 4 laptop i7 32GB RAM 1TB SSD",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "5 units of HP Pro Tower 400 G9 Core i3 8 GB 512GB desktop",
+        "description_as_written": "HP Pro Tower 400 G9 Core i3 8 GB 512GB desktop",
+        "quantity": "5",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "40 Dell Vostro 3520 Core i5 16 GB 512GB laptop",
+        "description_as_written": "Dell Vostro 3520 Core i5 16 GB 512GB laptop",
+        "quantity": "40",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "T14G4-I7-32-1TB",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I5-16-512",
+      "qty": "40",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

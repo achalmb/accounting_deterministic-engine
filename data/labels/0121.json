@@ -1,0 +1,947 @@
+{
+  "n": 121,
+  "file": "0121_long_order.eml",
+  "message_id": "<0121.538662058@mail.hisaragro.example>",
+  "category": "long_order",
+  "received_at": "2026-12-15T13:30:00+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": "4500077123",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "TP-Link Archer AX55 AX3000 Wi-Fi 6 Router - 2 nos",
+        "description_as_written": "TP-Link Archer AX55 AX3000 Wi-Fi 6 Router",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco ISR 1111 Integrated Services Router - 3 nos",
+        "description_as_written": "Cisco ISR 1111 Integrated Services Router",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco Catalyst C9200L-24T-4G 24-Port Managed Switch - 4 nos",
+        "description_as_written": "Cisco Catalyst C9200L-24T-4G 24-Port Managed Switch",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco Catalyst C9200L-48T-4G 48-Port Managed Switch - 5 nos",
+        "description_as_written": "Cisco Catalyst C9200L-48T-4G 48-Port Managed Switch",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco Business CBS250-24T-4G 24-Port Smart Switch - 6 nos",
+        "description_as_written": "Cisco Business CBS250-24T-4G 24-Port Smart Switch",
+        "quantity": "6",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco Business CBS350-24P-4G 24-Port PoE Managed Switch - 7 nos",
+        "description_as_written": "Cisco Business CBS350-24P-4G 24-Port PoE Managed Switch",
+        "quantity": "7",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 16GB DDR4 3200MHz Desktop Memory - 8 nos",
+        "description_as_written": "Crucial 16GB DDR4 3200MHz Desktop Memory",
+        "quantity": "8",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 16GB DDR4 3200MHz Laptop Memory - 9 nos",
+        "description_as_written": "Crucial 16GB DDR4 3200MHz Laptop Memory",
+        "quantity": "9",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 8GB DDR4 3200MHz Desktop Memory - 10 nos",
+        "description_as_written": "Crucial 8GB DDR4 3200MHz Desktop Memory",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 8GB DDR4 3200MHz Laptop Memory - 2 nos",
+        "description_as_written": "Crucial 8GB DDR4 3200MHz Laptop Memory",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 16GB DDR5 4800MHz Desktop Memory - 3 nos",
+        "description_as_written": "Crucial 16GB DDR5 4800MHz Desktop Memory",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 16GB DDR5 4800MHz Laptop Memory - 4 nos",
+        "description_as_written": "Crucial 16GB DDR5 4800MHz Laptop Memory",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 32GB DDR5 4800MHz Desktop Memory - 5 nos",
+        "description_as_written": "Crucial 32GB DDR5 4800MHz Desktop Memory",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 32GB DDR5 4800MHz Laptop Memory - 6 nos",
+        "description_as_written": "Crucial 32GB DDR5 4800MHz Laptop Memory",
+        "quantity": "6",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell 16GB DDR4 3200MHz ECC Server Memory - 7 nos",
+        "description_as_written": "Dell 16GB DDR4 3200MHz ECC Server Memory",
+        "quantity": "7",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "D-Link DGS-1008A 8-Port Gigabit Desktop Switch - 8 nos",
+        "description_as_written": "D-Link DGS-1008A 8-Port Gigabit Desktop Switch",
+        "quantity": "8",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "D-Link DGS-1024C 24-Port Gigabit Rackmount Switch - 9 nos",
+        "description_as_written": "D-Link DGS-1024C 24-Port Gigabit Rackmount Switch",
+        "quantity": "9",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HPE ProLiant DL20 Gen10 Plus Xeon E-2314 16GB 1TB HDD Rack Server - 10 nos",
+        "description_as_written": "HPE ProLiant DL20 Gen10 Plus Xeon E-2314 16GB 1TB HDD Rack Server",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HPE ProLiant DL380 Gen10 Plus Xeon Silver 4314 32GB 2.4TB SAS Rack Server - 2 nos",
+        "description_as_written": "HPE ProLiant DL380 Gen10 Plus Xeon Silver 4314 32GB 2.4TB SAS Rack Server",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 Core i5-1335U 16GB 512GB SSD Laptop - 3 nos",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 Core i5-1335U 16GB 512GB SSD Laptop",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 Core i7-1355U 16GB 512GB SSD Laptop - 4 nos",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 Core i7-1355U 16GB 512GB SSD Laptop",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP EliteBook 840 G10 Core i7-1355U 16GB 512GB SSD Laptop - 5 nos",
+        "description_as_written": "HP EliteBook 840 G10 Core i7-1355U 16GB 512GB SSD Laptop",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER605 Gigabit VPN Router - 6 nos",
+        "description_as_written": "TP-Link Omada ER605 Gigabit VPN Router",
+        "quantity": "6",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER7206 Gigabit Multi-WAN VPN Router - 7 nos",
+        "description_as_written": "TP-Link Omada ER7206 Gigabit Multi-WAN VPN Router",
+        "quantity": "7",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Netgear GS308 8-Port Gigabit Desktop Switch - 8 nos",
+        "description_as_written": "Netgear GS308 8-Port Gigabit Desktop Switch",
+        "quantity": "8",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP Pro Tower 400 G9 Core i3-12100 8GB 512GB SSD Desktop - 9 nos",
+        "description_as_written": "HP Pro Tower 400 G9 Core i3-12100 8GB 512GB SSD Desktop",
+        "quantity": "9",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP Pro Tower 400 G9 Core i5-12500 16GB 512GB SSD Desktop - 10 nos",
+        "description_as_written": "HP Pro Tower 400 G9 Core i5-12500 16GB 512GB SSD Desktop",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Aruba Instant On 1930 JL682A 24-Port Gigabit Smart Switch - 2 nos",
+        "description_as_written": "Aruba Instant On 1930 JL682A 24-Port Gigabit Smart Switch",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 16GB DDR4 3200MHz Desktop Memory - 3 nos",
+        "description_as_written": "Kingston ValueRAM 16GB DDR4 3200MHz Desktop Memory",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 16GB DDR4 3200MHz Laptop Memory - 4 nos",
+        "description_as_written": "Kingston ValueRAM 16GB DDR4 3200MHz Laptop Memory",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 8GB DDR4 3200MHz Desktop Memory - 5 nos",
+        "description_as_written": "Kingston ValueRAM 8GB DDR4 3200MHz Desktop Memory",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 8GB DDR4 3200MHz Laptop Memory - 6 nos",
+        "description_as_written": "Kingston ValueRAM 8GB DDR4 3200MHz Laptop Memory",
+        "quantity": "6",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 16GB DDR5 4800MHz Desktop Memory - 7 nos",
+        "description_as_written": "Kingston ValueRAM 16GB DDR5 4800MHz Desktop Memory",
+        "quantity": "7",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 16GB DDR5 4800MHz Laptop Memory - 8 nos",
+        "description_as_written": "Kingston ValueRAM 16GB DDR5 4800MHz Laptop Memory",
+        "quantity": "8",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 32GB DDR5 4800MHz Desktop Memory - 9 nos",
+        "description_as_written": "Kingston ValueRAM 32GB DDR5 4800MHz Desktop Memory",
+        "quantity": "9",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston ValueRAM 32GB DDR5 4800MHz Laptop Memory - 10 nos",
+        "description_as_written": "Kingston ValueRAM 32GB DDR5 4800MHz Laptop Memory",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell Latitude 5440 Core i5-1335U 16GB 512GB SSD Laptop - 2 nos",
+        "description_as_written": "Dell Latitude 5440 Core i5-1335U 16GB 512GB SSD Laptop",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell Latitude 5440 Core i5-1335U 8GB 512GB SSD Laptop - 3 nos",
+        "description_as_written": "Dell Latitude 5440 Core i5-1335U 8GB 512GB SSD Laptop",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell Latitude 5440 Core i7-1355U 16GB 512GB SSD Laptop - 4 nos",
+        "description_as_written": "Dell Latitude 5440 Core i7-1355U 16GB 512GB SSD Laptop",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkCentre M70t Gen 4 Core i5-13400 16GB 512GB SSD Desktop - 5 nos",
+        "description_as_written": "Lenovo ThinkCentre M70t Gen 4 Core i5-13400 16GB 512GB SSD Desktop",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkCentre M70t Gen 4 Core i7-13700 16GB 1TB SSD Desktop - 6 nos",
+        "description_as_written": "Lenovo ThinkCentre M70t Gen 4 Core i7-13700 16GB 1TB SSD Desktop",
+        "quantity": "6",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HPE ProLiant ML30 Gen10 Plus Xeon E-2314 16GB 1TB HDD Tower Server - 7 nos",
+        "description_as_written": "HPE ProLiant ML30 Gen10 Plus Xeon E-2314 16GB 1TB HDD Tower Server",
+        "quantity": "7",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 Tower Core i5-13500 16GB 512GB SSD Desktop - 8 nos",
+        "description_as_written": "Dell OptiPlex 7010 Tower Core i5-13500 16GB 512GB SSD Desktop",
+        "quantity": "8",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 Tower Core i5-13500 8GB 512GB SSD Desktop - 9 nos",
+        "description_as_written": "Dell OptiPlex 7010 Tower Core i5-13500 8GB 512GB SSD Desktop",
+        "quantity": "9",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 Tower Core i7-13700 16GB 512GB SSD Desktop - 10 nos",
+        "description_as_written": "Dell OptiPlex 7010 Tower Core i7-13700 16GB 512GB SSD Desktop",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "3 TP-Link TL-SG1008D switches",
+        "description_as_written": "TP-Link TL-SG1008D switches",
+        "quantity": "3",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "ARCHER-AX55",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "C1111-4P",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "C9200L-24T-4G",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "C9200L-48T-4G",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "CBS250-24T-4G",
+      "qty": "6",
+      "unit": "nos"
+    },
+    {
+      "sku": "CBS350-24P-4G",
+      "qty": "7",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-16-D",
+      "qty": "8",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-16-L",
+      "qty": "9",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-8-D",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-8-L",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-D",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-D",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "6",
+      "unit": "nos"
+    },
+    {
+      "sku": "DELL-ECC-16",
+      "qty": "7",
+      "unit": "nos"
+    },
+    {
+      "sku": "DGS-1008A",
+      "qty": "8",
+      "unit": "nos"
+    },
+    {
+      "sku": "DGS-1024C",
+      "qty": "9",
+      "unit": "nos"
+    },
+    {
+      "sku": "DL20-G10P",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "DL380-G10P",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I5-16-512",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "6",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER7206",
+      "qty": "7",
+      "unit": "nos"
+    },
+    {
+      "sku": "GS308",
+      "qty": "8",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "9",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "JL682A",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-16-D",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-D",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-L",
+      "qty": "6",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "7",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-L",
+      "qty": "8",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-32-D",
+      "qty": "9",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-32-L",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I5-8-512",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I7-16-512",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I5-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I7-16-1TB",
+      "qty": "6",
+      "unit": "nos"
+    },
+    {
+      "sku": "ML30-G10P",
+      "qty": "7",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-16-512",
+      "qty": "8",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-8-512",
+      "qty": "9",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I7-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1008D",
+      "qty": "3",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

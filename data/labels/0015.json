@@ -1,0 +1,67 @@
+{
+  "n": 15,
+  "file": "0015_size_trap.eml",
+  "message_id": "<0015.403124688@mail.hisaragro.example>",
+  "category": "size_trap",
+  "received_at": "2026-12-15T10:02:17+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Kingston 16 GB DDR5 4800 MHz desktop RAM 50 nos",
+        "description_as_written": "Kingston 16 GB DDR5 4800 MHz desktop RAM",
+        "quantity": "50",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Nighthawk RAX50 Wi-Fi 6 router 4 nos",
+        "description_as_written": "Nighthawk RAX50 Wi-Fi 6 router",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "RAX50",
+      "qty": "4",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

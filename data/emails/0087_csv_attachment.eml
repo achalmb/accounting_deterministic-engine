@@ -1,0 +1,36 @@
+From: Neeraj Bhatia <it@fbdprecision.example>
+To: orders@javisystems.example
+Subject: Purchase Order 425/2026-27
+Date: Tue, 15 Dec 2026 16:59:55 +0530
+Message-ID: <0087.980428452@mail.fbdprecision.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==boundary-0087=="
+
+--==boundary-0087==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Sir,
+Please find attached our purchase order 425/2026-27. Kindly confirm and dispa=
+tch at the earliest.
+
+Regards,
+Neeraj Bhatia
+Faridabad Precision Components
+Mob: +91 88486 24707
+
+--==boundary-0087==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="PO_425-2026-27.csv"
+Content-Type: text/csv; charset="utf-8"
+MIME-Version: 1.0
+
+Uy5ObyxEZXNjcmlwdGlvbixRdWFudGl0eSxVbml0DQoxLFRMLVNHMTAwOEQgOC1wb3J0IHN3aXRj
+aCw1LE5PUw0KMixQcm9MaWFudCBNTDMwIEdlbjEwIFBsdXMgdG93ZXIgc2VydmVyLDMsTk9TDQoz
+LFRMLVNHMTAyNEQgMjQtcG9ydCBzd2l0Y2gsMTIsTk9TDQo0LEVsaXRlQm9vayA4NDAgRzEwIGxh
+cHRvcCBpNyAxNkdCIFJBTSA1MTJHQiBTU0QsMTAsTk9TDQo1LENydWNpYWwgRERSNSAzMkdCIGxh
+cHRvcCBtZW1vcnksMTAwLE5PUw0KNixEZWxsIExhdGl0dWRlIDU0NDAgaTUgMTZHQiA1MTJHQiw0
+MCxOT1MNCjcsQXJjaGVyIEFYNTUgd2lmaSByb3V0ZXIsMTAsTk9TDQo4LERlbGwgTGF0aXR1ZGUg
+NTQ0MCBDb3JlIGk3IDE2IEdCIDUxMkdCIGxhcHRvcCwyMCxOT1MNCg==
+
+--==boundary-0087==--

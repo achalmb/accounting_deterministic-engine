@@ -1,0 +1,1123 @@
+[
+  {
+    "sku": "OPT7010-I5-8-512",
+    "name": "Dell OptiPlex 7010 Tower Core i5-13500 8GB 512GB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "56000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "Dell",
+      "series": "OptiPlex",
+      "model": "7010 Tower",
+      "cpu": "i5-13500",
+      "tier": "i5",
+      "ram": "8",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "OPT7010-I5-16-512",
+    "name": "Dell OptiPlex 7010 Tower Core i5-13500 16GB 512GB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "62000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "Dell",
+      "series": "OptiPlex",
+      "model": "7010 Tower",
+      "cpu": "i5-13500",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "OPT7010-I7-16-512",
+    "name": "Dell OptiPlex 7010 Tower Core i7-13700 16GB 512GB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "78000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "Dell",
+      "series": "OptiPlex",
+      "model": "7010 Tower",
+      "cpu": "i7-13700",
+      "tier": "i7",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "HP400G9-I3-8-512",
+    "name": "HP Pro Tower 400 G9 Core i3-12100 8GB 512GB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "42000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "HP",
+      "series": "Pro Tower",
+      "model": "400 G9",
+      "cpu": "i3-12100",
+      "tier": "i3",
+      "ram": "8",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "HP400G9-I5-16-512",
+    "name": "HP Pro Tower 400 G9 Core i5-12500 16GB 512GB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "55000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "HP",
+      "series": "Pro Tower",
+      "model": "400 G9",
+      "cpu": "i5-12500",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "M70T-I5-16-512",
+    "name": "Lenovo ThinkCentre M70t Gen 4 Core i5-13400 16GB 512GB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "58000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "Lenovo",
+      "series": "ThinkCentre",
+      "model": "M70t Gen 4",
+      "cpu": "i5-13400",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "M70T-I7-16-1TB",
+    "name": "Lenovo ThinkCentre M70t Gen 4 Core i7-13700 16GB 1TB SSD Desktop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "74000.00",
+    "attributes": {
+      "family": "desktop",
+      "brand": "Lenovo",
+      "series": "ThinkCentre",
+      "model": "M70t Gen 4",
+      "cpu": "i7-13700",
+      "tier": "i7",
+      "ram": "16",
+      "storage": "1TB"
+    },
+    "active": true
+  },
+  {
+    "sku": "LAT5440-I5-8-512",
+    "name": "Dell Latitude 5440 Core i5-1335U 8GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "64000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "5440",
+      "cpu": "i5-1335U",
+      "tier": "i5",
+      "ram": "8",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "LAT5440-I5-16-512",
+    "name": "Dell Latitude 5440 Core i5-1335U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "70000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "5440",
+      "cpu": "i5-1335U",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "LAT5440-I7-16-512",
+    "name": "Dell Latitude 5440 Core i7-1355U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "84000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "5440",
+      "cpu": "i7-1355U",
+      "tier": "i7",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "VOS3520-I3-8-512",
+    "name": "Dell Vostro 3520 Core i3-1215U 8GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "38000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Dell",
+      "series": "Vostro",
+      "model": "3520",
+      "cpu": "i3-1215U",
+      "tier": "i3",
+      "ram": "8",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "VOS3520-I5-16-512",
+    "name": "Dell Vostro 3520 Core i5-1235U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "52000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Dell",
+      "series": "Vostro",
+      "model": "3520",
+      "cpu": "i5-1235U",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "PB440G10-I5-16-512",
+    "name": "HP ProBook 440 G10 Core i5-1335U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "68000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "HP",
+      "series": "ProBook",
+      "model": "440 G10",
+      "cpu": "i5-1335U",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "PB440G10-I7-16-1TB",
+    "name": "HP ProBook 440 G10 Core i7-1355U 16GB 1TB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "82000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "HP",
+      "series": "ProBook",
+      "model": "440 G10",
+      "cpu": "i7-1355U",
+      "tier": "i7",
+      "ram": "16",
+      "storage": "1TB"
+    },
+    "active": true
+  },
+  {
+    "sku": "EB840G10-I7-16-512",
+    "name": "HP EliteBook 840 G10 Core i7-1355U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "105000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "HP",
+      "series": "EliteBook",
+      "model": "840 G10",
+      "cpu": "i7-1355U",
+      "tier": "i7",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "E14G5-I5-16-512",
+    "name": "Lenovo ThinkPad E14 Gen 5 Core i5-1335U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "66000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "E14 Gen 5",
+      "cpu": "i5-1335U",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "E14G5-I7-16-512",
+    "name": "Lenovo ThinkPad E14 Gen 5 Core i7-1355U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "78000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "E14 Gen 5",
+      "cpu": "i7-1355U",
+      "tier": "i7",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "T14G4-I5-16-512",
+    "name": "Lenovo ThinkPad T14 Gen 4 Core i5-1345U 16GB 512GB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "92000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "T14 Gen 4",
+      "cpu": "i5-1345U",
+      "tier": "i5",
+      "ram": "16",
+      "storage": "512GB"
+    },
+    "active": true
+  },
+  {
+    "sku": "T14G4-I7-32-1TB",
+    "name": "Lenovo ThinkPad T14 Gen 4 Core i7-1365U 32GB 1TB SSD Laptop",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "125000.00",
+    "attributes": {
+      "family": "laptop",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "T14 Gen 4",
+      "cpu": "i7-1365U",
+      "tier": "i7",
+      "ram": "32",
+      "storage": "1TB"
+    },
+    "active": true
+  },
+  {
+    "sku": "PE-T150",
+    "name": "Dell PowerEdge T150 Xeon E-2314 16GB 2TB HDD Tower Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "145000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "Dell",
+      "series": "PowerEdge",
+      "model": "T150",
+      "cpu": "Xeon E-2314",
+      "ram": "16",
+      "storage": "2TB HDD",
+      "form": "Tower"
+    },
+    "active": true
+  },
+  {
+    "sku": "PE-R250",
+    "name": "Dell PowerEdge R250 Xeon E-2314 16GB 2TB HDD Rack Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "160000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "Dell",
+      "series": "PowerEdge",
+      "model": "R250",
+      "cpu": "Xeon E-2314",
+      "ram": "16",
+      "storage": "2TB HDD",
+      "form": "Rack"
+    },
+    "active": true
+  },
+  {
+    "sku": "PE-R550",
+    "name": "Dell PowerEdge R550 Xeon Silver 4314 32GB 2.4TB SAS Rack Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "385000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "Dell",
+      "series": "PowerEdge",
+      "model": "R550",
+      "cpu": "Xeon Silver 4314",
+      "ram": "32",
+      "storage": "2.4TB SAS",
+      "form": "Rack"
+    },
+    "active": true
+  },
+  {
+    "sku": "DL20-G10P",
+    "name": "HPE ProLiant DL20 Gen10 Plus Xeon E-2314 16GB 1TB HDD Rack Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "175000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "HPE",
+      "series": "ProLiant",
+      "model": "DL20 Gen10 Plus",
+      "cpu": "Xeon E-2314",
+      "ram": "16",
+      "storage": "1TB HDD",
+      "form": "Rack"
+    },
+    "active": true
+  },
+  {
+    "sku": "ML30-G10P",
+    "name": "HPE ProLiant ML30 Gen10 Plus Xeon E-2314 16GB 1TB HDD Tower Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "150000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "HPE",
+      "series": "ProLiant",
+      "model": "ML30 Gen10 Plus",
+      "cpu": "Xeon E-2314",
+      "ram": "16",
+      "storage": "1TB HDD",
+      "form": "Tower"
+    },
+    "active": true
+  },
+  {
+    "sku": "DL380-G10P",
+    "name": "HPE ProLiant DL380 Gen10 Plus Xeon Silver 4314 32GB 2.4TB SAS Rack Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "520000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "HPE",
+      "series": "ProLiant",
+      "model": "DL380 Gen10 Plus",
+      "cpu": "Xeon Silver 4314",
+      "ram": "32",
+      "storage": "2.4TB SAS",
+      "form": "Rack"
+    },
+    "active": true
+  },
+  {
+    "sku": "SR250-V2",
+    "name": "Lenovo ThinkSystem SR250 V2 Xeon E-2378 16GB 2TB HDD Rack Server",
+    "unit": "nos",
+    "hsn": "8471",
+    "gst_rate": "18",
+    "price": "190000.00",
+    "attributes": {
+      "family": "server",
+      "brand": "Lenovo",
+      "series": "ThinkSystem",
+      "model": "SR250 V2",
+      "cpu": "Xeon E-2378",
+      "ram": "16",
+      "storage": "2TB HDD",
+      "form": "Rack"
+    },
+    "active": true
+  },
+  {
+    "sku": "C1111-4P",
+    "name": "Cisco ISR 1111 Integrated Services Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "95000.00",
+    "attributes": {
+      "family": "router",
+      "brand": "Cisco",
+      "series": "ISR",
+      "model": "1111",
+      "wifi6": "False"
+    },
+    "active": true
+  },
+  {
+    "sku": "RV340",
+    "name": "Cisco RV RV340 Dual WAN Gigabit VPN Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "28000.00",
+    "attributes": {
+      "family": "router",
+      "brand": "Cisco",
+      "series": "RV",
+      "model": "RV340",
+      "wifi6": "False"
+    },
+    "active": true
+  },
+  {
+    "sku": "ER605",
+    "name": "TP-Link Omada ER605 Gigabit VPN Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "6500.00",
+    "attributes": {
+      "family": "router",
+      "brand": "TP-Link",
+      "series": "Omada",
+      "model": "ER605",
+      "wifi6": "False"
+    },
+    "active": true
+  },
+  {
+    "sku": "ER7206",
+    "name": "TP-Link Omada ER7206 Gigabit Multi-WAN VPN Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "13500.00",
+    "attributes": {
+      "family": "router",
+      "brand": "TP-Link",
+      "series": "Omada",
+      "model": "ER7206",
+      "wifi6": "False"
+    },
+    "active": true
+  },
+  {
+    "sku": "ARCHER-AX55",
+    "name": "TP-Link Archer AX55 AX3000 Wi-Fi 6 Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "7800.00",
+    "attributes": {
+      "family": "router",
+      "brand": "TP-Link",
+      "series": "Archer",
+      "model": "AX55",
+      "wifi6": "True"
+    },
+    "active": true
+  },
+  {
+    "sku": "RB750GR3",
+    "name": "MikroTik hEX RB750Gr3 Gigabit Ethernet Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "5200.00",
+    "attributes": {
+      "family": "router",
+      "brand": "MikroTik",
+      "series": "hEX",
+      "model": "RB750Gr3",
+      "wifi6": "False"
+    },
+    "active": true
+  },
+  {
+    "sku": "RAX50",
+    "name": "Netgear Nighthawk RAX50 AX5400 Wi-Fi 6 Router",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "18500.00",
+    "attributes": {
+      "family": "router",
+      "brand": "Netgear",
+      "series": "Nighthawk",
+      "model": "RAX50",
+      "wifi6": "True"
+    },
+    "active": true
+  },
+  {
+    "sku": "C9200L-24T-4G",
+    "name": "Cisco Catalyst C9200L-24T-4G 24-Port Managed Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "245000.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "Cisco",
+      "series": "Catalyst",
+      "ports": "24",
+      "kind": "Managed"
+    },
+    "active": true
+  },
+  {
+    "sku": "C9200L-48T-4G",
+    "name": "Cisco Catalyst C9200L-48T-4G 48-Port Managed Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "395000.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "Cisco",
+      "series": "Catalyst",
+      "ports": "48",
+      "kind": "Managed"
+    },
+    "active": true
+  },
+  {
+    "sku": "CBS250-24T-4G",
+    "name": "Cisco Business CBS250-24T-4G 24-Port Smart Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "32000.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "Cisco",
+      "series": "Business",
+      "ports": "24",
+      "kind": "Smart"
+    },
+    "active": true
+  },
+  {
+    "sku": "CBS350-24P-4G",
+    "name": "Cisco Business CBS350-24P-4G 24-Port PoE Managed Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "58000.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "Cisco",
+      "series": "Business",
+      "ports": "24",
+      "kind": "PoE Managed"
+    },
+    "active": true
+  },
+  {
+    "sku": "TL-SG1008D",
+    "name": "TP-Link TL-SG1008D 8-Port Gigabit Desktop Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "1600.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "TP-Link",
+      "series": "",
+      "ports": "8",
+      "kind": "Gigabit Desktop"
+    },
+    "active": true
+  },
+  {
+    "sku": "TL-SG1016D",
+    "name": "TP-Link TL-SG1016D 16-Port Gigabit Rackmount Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "4200.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "TP-Link",
+      "series": "",
+      "ports": "16",
+      "kind": "Gigabit Rackmount"
+    },
+    "active": true
+  },
+  {
+    "sku": "TL-SG1024D",
+    "name": "TP-Link TL-SG1024D 24-Port Gigabit Rackmount Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "6200.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "TP-Link",
+      "series": "",
+      "ports": "24",
+      "kind": "Gigabit Rackmount"
+    },
+    "active": true
+  },
+  {
+    "sku": "TL-SG3428",
+    "name": "TP-Link JetStream TL-SG3428 24-Port Gigabit L2+ Managed Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "15500.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "TP-Link",
+      "series": "JetStream",
+      "ports": "24",
+      "kind": "Gigabit L2+ Managed"
+    },
+    "active": true
+  },
+  {
+    "sku": "DGS-1008A",
+    "name": "D-Link DGS-1008A 8-Port Gigabit Desktop Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "1400.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "D-Link",
+      "series": "",
+      "ports": "8",
+      "kind": "Gigabit Desktop"
+    },
+    "active": true
+  },
+  {
+    "sku": "DGS-1024C",
+    "name": "D-Link DGS-1024C 24-Port Gigabit Rackmount Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "5900.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "D-Link",
+      "series": "",
+      "ports": "24",
+      "kind": "Gigabit Rackmount"
+    },
+    "active": true
+  },
+  {
+    "sku": "GS308",
+    "name": "Netgear GS308 8-Port Gigabit Desktop Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "2100.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "Netgear",
+      "series": "",
+      "ports": "8",
+      "kind": "Gigabit Desktop"
+    },
+    "active": true
+  },
+  {
+    "sku": "JL682A",
+    "name": "Aruba Instant On 1930 JL682A 24-Port Gigabit Smart Switch",
+    "unit": "nos",
+    "hsn": "8517",
+    "gst_rate": "18",
+    "price": "38000.00",
+    "attributes": {
+      "family": "switch",
+      "brand": "Aruba",
+      "series": "Instant On 1930",
+      "ports": "24",
+      "kind": "Gigabit Smart"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR4-8-D",
+    "name": "Kingston ValueRAM 8GB DDR4 3200MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "1800.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "desktop",
+      "size": "8"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR4-16-D",
+    "name": "Kingston ValueRAM 16GB DDR4 3200MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "3300.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "desktop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR4-8-L",
+    "name": "Kingston ValueRAM 8GB DDR4 3200MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "1900.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "laptop",
+      "size": "8"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR4-16-L",
+    "name": "Kingston ValueRAM 16GB DDR4 3200MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "3400.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "laptop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR5-16-D",
+    "name": "Kingston ValueRAM 16GB DDR5 4800MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "4500.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "desktop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR5-32-D",
+    "name": "Kingston ValueRAM 32GB DDR5 4800MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "8800.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "desktop",
+      "size": "32"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR5-16-L",
+    "name": "Kingston ValueRAM 16GB DDR5 4800MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "4600.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "laptop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "KIN-DDR5-32-L",
+    "name": "Kingston ValueRAM 32GB DDR5 4800MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "8900.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Kingston",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "laptop",
+      "size": "32"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR4-8-D",
+    "name": "Crucial 8GB DDR4 3200MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "1700.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "desktop",
+      "size": "8"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR4-16-D",
+    "name": "Crucial 16GB DDR4 3200MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "3200.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "desktop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR4-8-L",
+    "name": "Crucial 8GB DDR4 3200MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "1800.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "laptop",
+      "size": "8"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR4-16-L",
+    "name": "Crucial 16GB DDR4 3200MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "3300.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "laptop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR5-16-D",
+    "name": "Crucial 16GB DDR5 4800MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "4400.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "desktop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR5-32-D",
+    "name": "Crucial 32GB DDR5 4800MHz Desktop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "8700.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "desktop",
+      "size": "32"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR5-16-L",
+    "name": "Crucial 16GB DDR5 4800MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "4500.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "laptop",
+      "size": "16"
+    },
+    "active": true
+  },
+  {
+    "sku": "CRU-DDR5-32-L",
+    "name": "Crucial 32GB DDR5 4800MHz Laptop Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "8800.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Crucial",
+      "gen": "DDR5",
+      "speed": "4800",
+      "form": "laptop",
+      "size": "32"
+    },
+    "active": true
+  },
+  {
+    "sku": "SAM-RDIMM-32",
+    "name": "Samsung 32GB DDR4 3200MHz ECC Registered Server Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "9500.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Samsung",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "server",
+      "size": "32"
+    },
+    "active": true
+  },
+  {
+    "sku": "SAM-RDIMM-64",
+    "name": "Samsung 64GB DDR4 3200MHz ECC Registered Server Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "18500.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Samsung",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "server",
+      "size": "64"
+    },
+    "active": true
+  },
+  {
+    "sku": "DELL-ECC-16",
+    "name": "Dell 16GB DDR4 3200MHz ECC Server Memory",
+    "unit": "nos",
+    "hsn": "8473",
+    "gst_rate": "18",
+    "price": "6500.00",
+    "attributes": {
+      "family": "memory",
+      "brand": "Dell",
+      "gen": "DDR4",
+      "speed": "3200",
+      "form": "server",
+      "size": "16"
+    },
+    "active": true
+  }
+]

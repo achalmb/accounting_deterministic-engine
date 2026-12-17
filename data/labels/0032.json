@@ -1,0 +1,89 @@
+{
+  "n": 32,
+  "file": "0032_unknown_sender.eml",
+  "message_id": "<0032.598137488@mail.rewarilogistics.example>",
+  "category": "unknown_sender",
+  "received_at": "2026-12-15T11:20:00+05:30",
+  "expected_priority": 2,
+  "expected_intent": "order",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Rewari Logistics",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Qty 20 pcs - ThinkCentre M70t Gen 4 desktop i5 16GB RAM 512GB SSD",
+        "description_as_written": "ThinkCentre M70t Gen 4 desktop i5 16GB RAM 512GB SSD",
+        "quantity": "20",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 5 nos - Dell Latitude 5440 Core i7 16 GB 512GB laptop",
+        "description_as_written": "Dell Latitude 5440 Core i7 16 GB 512GB laptop",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 2 nos - HPE ProLiant DL380 Gen10 Plus server",
+        "description_as_written": "HPE ProLiant DL380 Gen10 Plus server",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "M70T-I5-16-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I7-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "DL380-G10P",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "customer_unresolved"
+  ],
+  "expected_held": []
+}

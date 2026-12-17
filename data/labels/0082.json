@@ -1,0 +1,67 @@
+{
+  "n": 82,
+  "file": "0082_size_trap.eml",
+  "message_id": "<0082.723597716@mail.hisaragro.example>",
+  "category": "size_trap",
+  "received_at": "2026-12-15T16:26:02+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Nighthawk RAX50 Wi-Fi 6 router 3 nos",
+        "description_as_written": "Nighthawk RAX50 Wi-Fi 6 router",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "EliteBook 840 G10 i7 16 GB 512GB SSD - 10",
+        "description_as_written": "EliteBook 840 G10 i7 16 GB 512GB SSD",
+        "quantity": "10",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "RAX50",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "10",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

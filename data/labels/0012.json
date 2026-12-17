@@ -1,0 +1,25 @@
+{
+  "n": 12,
+  "file": "0012_inquiry.eml",
+  "message_id": "<0012.530489781@mail.hisaragro.example>",
+  "category": "inquiry",
+  "received_at": "2026-12-15T09:39:25+05:30",
+  "expected_priority": 3,
+  "expected_intent": "inquiry",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "inquiry",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

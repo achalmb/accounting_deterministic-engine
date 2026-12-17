@@ -1,0 +1,64 @@
+{
+  "n": 120,
+  "file": "0120_unknown_items.eml",
+  "message_id": "<0120.680815731@mail.jaipurinfotech.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T09:03:18+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "HP 680 ink cartridge x 12",
+        "description_as_written": "HP 680 ink cartridge",
+        "quantity": "12",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston 8GB DDR4 laptop RAM x 4",
+        "description_as_written": "Kingston 8GB DDR4 laptop RAM",
+        "quantity": "4",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR4-8-L",
+      "qty": "4",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "ink cartridge"
+  ]
+}

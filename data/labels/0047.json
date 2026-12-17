@@ -1,0 +1,107 @@
+{
+  "n": 47,
+  "file": "0047_repeat_order.eml",
+  "message_id": "<0047.125673445@mail.karnalpublicschool.example>",
+  "category": "repeat_order",
+  "received_at": "2026-12-15T12:37:14+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C003",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "PO-4394",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "Cisco ISR 1111 Integrated Services Router",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0006"
+        }
+      },
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "Netgear GS308 8-Port Gigabit Desktop Switch",
+        "quantity": "1",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0006"
+        }
+      },
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "Cisco Catalyst C9200L-24T-4G 24-Port Managed Switch",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0006"
+        }
+      },
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "Samsung 64GB DDR4 3200MHz ECC Registered Server Memory",
+        "quantity": "100",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0006"
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "C1111-4P",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "GS308",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "C9200L-24T-4G",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "SAM-RDIMM-64",
+      "qty": "100",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

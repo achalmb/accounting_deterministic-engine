@@ -1,0 +1,42 @@
+{
+  "n": 5,
+  "file": "0005_amend_add_remove.eml",
+  "message_id": "<0005.822977979@mail.fbdprecision.example>",
+  "category": "amend_add_remove",
+  "received_at": "2026-12-15T09:06:50+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C002",
+  "revises_order_ref": "ORD-0004",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "458/2026-27",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Please remove the Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop from this order.",
+        "action": "remove_item",
+        "target_as_written": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop",
+        "old_qty_as_written": null,
+        "new_qty_as_written": null,
+        "unit_as_written": null
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "remove_item",
+      "target_line_no": 2,
+      "sku": "E14G5-I7-16-512",
+      "old_qty": "5",
+      "new_qty": null
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

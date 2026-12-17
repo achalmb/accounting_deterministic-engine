@@ -1,0 +1,42 @@
+{
+  "n": 71,
+  "file": "0071_amend_change_qty.eml",
+  "message_id": "<0071.400460098@mail.hisaragro.example>",
+  "category": "amend_change_qty",
+  "received_at": "2026-12-15T15:04:02+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C006",
+  "revises_order_ref": "ORD-0012",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "A-6139",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "I don't want 1, I want 4 pieces.",
+        "action": "change_qty",
+        "target_as_written": null,
+        "old_qty_as_written": "1",
+        "new_qty_as_written": "4",
+        "unit_as_written": "pieces"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "change_qty",
+      "target_line_no": 3,
+      "sku": "C9200L-24T-4G",
+      "old_qty": "1",
+      "new_qty": "4"
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

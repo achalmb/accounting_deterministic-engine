@@ -1,0 +1,67 @@
+{
+  "n": 89,
+  "file": "0089_one_liner.eml",
+  "message_id": "<0089.180348617@mail.panipattextiles.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T17:05:57+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C004",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Cisco 1111 router 10 pcs",
+        "description_as_written": "Cisco 1111 router",
+        "quantity": "10",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "40 pcs Dell Latitude 5440 Core i5 16 GB 512GB laptop",
+        "description_as_written": "Dell Latitude 5440 Core i5 16 GB 512GB laptop",
+        "quantity": "40",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "C1111-4P",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "40",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

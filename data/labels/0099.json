@@ -1,0 +1,47 @@
+{
+  "n": 99,
+  "file": "0099_one_liner.eml",
+  "message_id": "<0099.438238241@mail.fbdprecision.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T17:46:32+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C002",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Vostro 3520 laptop i5 16GB RAM 512GB SSD 25",
+        "description_as_written": "Vostro 3520 laptop i5 16GB RAM 512GB SSD",
+        "quantity": "25",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "VOS3520-I5-16-512",
+      "qty": "25",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

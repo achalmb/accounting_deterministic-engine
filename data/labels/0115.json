@@ -1,0 +1,43 @@
+{
+  "n": 115,
+  "file": "0115_unknown_items.eml",
+  "message_id": "<0115.452596950@mail.gurugramtech.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T14:12:38+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Gurugram Tech Solutions Pvt Ltd",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Logitech M235 wireless mouse - 25",
+        "description_as_written": "Logitech M235 wireless mouse",
+        "quantity": "25",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "M235"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "n": 61,
+  "file": "0061_newsletter.eml",
+  "message_id": "<0061.430187039@mail.itdistributor.example>",
+  "category": "newsletter",
+  "received_at": "2026-12-15T14:17:11+05:30",
+  "expected_priority": 3,
+  "expected_intent": "other",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "other",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

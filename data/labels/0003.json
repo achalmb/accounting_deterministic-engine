@@ -1,0 +1,87 @@
+{
+  "n": 3,
+  "file": "0003_multi_item_sentence.eml",
+  "message_id": "<0003.228205773@mail.delhiinfra.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T09:06:31+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": "615/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "HPE DL20 Gen10 Plus 16GB server 4",
+        "description_as_written": "HPE DL20 Gen10 Plus 16GB server",
+        "quantity": "4",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR4 ECC server memory Dell 100 units",
+        "description_as_written": "16 GB DDR4 ECC server memory Dell",
+        "quantity": "100",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "20 nos. Crucial 16GB DDR5 SODIMM RAM",
+        "description_as_written": "Crucial 16GB DDR5 SODIMM RAM",
+        "quantity": "20",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "DL20-G10P",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "DELL-ECC-16",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,107 @@
+{
+  "n": 74,
+  "file": "0074_repeat_order.eml",
+  "message_id": "<0074.348541776@mail.noidasoft.example>",
+  "category": "repeat_order",
+  "received_at": "2026-12-15T15:35:47+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "PO-3292",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "Crucial 8GB DDR4 3200MHz Laptop Memory",
+        "quantity": "50",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0014"
+        }
+      },
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "Dell Latitude 5440 Core i5-1335U 16GB 512GB SSD Laptop",
+        "quantity": "40",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0014"
+        }
+      },
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "D-Link DGS-1024C 24-Port Gigabit Rackmount Switch",
+        "quantity": "1",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0014"
+        }
+      },
+      {
+        "source_text": "Kindly send the same items as our previous order",
+        "description_as_written": "TP-Link JetStream TL-SG3428 24-Port Gigabit L2+ Managed Switch",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0014"
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR4-8-L",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "40",
+      "unit": "nos"
+    },
+    {
+      "sku": "DGS-1024C",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG3428",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

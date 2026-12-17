@@ -1,0 +1,34 @@
+From: Ankit Sharma <purchase@gurugramtech.example>
+To: orders@javisystems.example
+Subject: Purchase Order A-6375
+Date: Tue, 15 Dec 2026 14:16:41 +0530
+Message-ID: <0060.880841206@mail.gurugramtech.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==boundary-0060=="
+
+--==boundary-0060==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Sir,
+Please find attached our purchase order A-6375. Kindly confirm and dispatch a=
+t the earliest.
+
+Best regards,
+Ankit Sharma
+Gurugram Tech Solutions Pvt Ltd
+Mob: +91 93700 12853
+
+--==boundary-0060==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="PO_A-6375.csv"
+Content-Type: text/csv; charset="utf-8"
+MIME-Version: 1.0
+
+U3IgTm8sSXRlbSBEZXNjcmlwdGlvbixRdHksVU9NLFJhdGUNCjEsU2Ftc3VuZyA2NEdCIEREUjQg
+RUNDIHJlZ2lzdGVyZWQgc2VydmVyIFJBTSwyMCxOT1MsMTg1MDAuMDANCjIsVm9zdHJvIDM1MjAg
+aTUvMTZHQi81MTJHQiwyMCxOT1MsNTIwMDAuMDANCjMsQ3J1Y2lhbCBERFI1IDE2R0IgZGVza3Rv
+cCBtZW1vcnksMjAsTk9TLDQ0MDAuMDANCjQsTGF0aXR1ZGUgNTQ0MCBpNS84R0IvNTEyR0IsMSxO
+T1MsNjQwMDAuMDANCg==
+
+--==boundary-0060==--

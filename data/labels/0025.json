@@ -1,0 +1,149 @@
+{
+  "n": 25,
+  "file": "0025_price_in_email.eml",
+  "message_id": "<0025.413097844@mail.noidasoft.example>",
+  "category": "price_in_email",
+  "received_at": "2026-12-15T10:36:38+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": "A-4290",
+    "requested_delivery": "urgently",
+    "items": [
+      {
+        "source_text": "D-Link 24 port gigabit rackmount switch DGS-1024C : 4 units @ Rs 5310.00 each",
+        "description_as_written": "D-Link 24 port gigabit rackmount switch DGS-1024C",
+        "quantity": "4",
+        "unit_as_written": "units",
+        "price_as_written": "5310.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER605 router : 10 pcs @ Rs 5850.00 each",
+        "description_as_written": "TP-Link Omada ER605 router",
+        "quantity": "10",
+        "unit_as_written": "pcs",
+        "price_as_written": "5850.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "PowerEdge R550 rack server : 4 units",
+        "description_as_written": "PowerEdge R550 rack server",
+        "quantity": "4",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco RV RV340 router : 3 nos",
+        "description_as_written": "Cisco RV RV340 router",
+        "quantity": "3",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston DDR5 32GB laptop memory : 25 pcs",
+        "description_as_written": "Kingston DDR5 32GB laptop memory",
+        "quantity": "25",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 16GB laptop memory : 20 pcs",
+        "description_as_written": "Crucial DDR5 16GB laptop memory",
+        "quantity": "20",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "DGS-1024C",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-R550",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "RV340",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-32-L",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "price_differs_from_list"
+  ],
+  "expected_held": []
+}

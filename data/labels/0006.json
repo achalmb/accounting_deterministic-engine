@@ -1,0 +1,67 @@
+{
+  "n": 6,
+  "file": "0006_one_liner.eml",
+  "message_id": "<0006.156556289@mail.delhiinfra.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T09:07:27+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "8 GB DDR4 3200 MHz laptop RAM Kingston 2",
+        "description_as_written": "8 GB DDR4 3200 MHz laptop RAM Kingston",
+        "quantity": "2",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP ProBook 440 G10 Core i7 16 GB 1TB laptop 20 pcs",
+        "description_as_written": "HP ProBook 440 G10 Core i7 16 GB 1TB laptop",
+        "quantity": "20",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR4-8-L",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "PB440G10-I7-16-1TB",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

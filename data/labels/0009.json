@@ -1,0 +1,44 @@
+{
+  "n": 9,
+  "file": "0009_amend_change_qty.eml",
+  "message_id": "<0009.963651372@mail.fbdprecision.example>",
+  "category": "amend_change_qty",
+  "received_at": "2026-12-15T09:29:43+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C002",
+  "revises_order_ref": "ORD-0003",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "PO-2188",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "I don't want 15, I want 60 units.",
+        "action": "change_qty",
+        "target_as_written": null,
+        "old_qty_as_written": "15",
+        "new_qty_as_written": "60",
+        "unit_as_written": "units"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "change_qty",
+      "target_line_no": null,
+      "sku": null,
+      "old_qty": "15",
+      "new_qty": "60"
+    }
+  ],
+  "expected_flags": [
+    "amendment_target_ambiguous"
+  ],
+  "expected_held": []
+}

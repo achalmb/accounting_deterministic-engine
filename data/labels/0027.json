@@ -1,0 +1,147 @@
+{
+  "n": 27,
+  "file": "0027_xlsx_attachment.eml",
+  "message_id": "<0027.942358213@mail.hisaragro.example>",
+  "category": "xlsx_attachment",
+  "received_at": "2026-12-15T11:01:14+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": "4500049552",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "TP-Link TL-SG1016D switch | 12 | NOS",
+        "description_as_written": "TP-Link TL-SG1016D switch",
+        "quantity": "12",
+        "unit_as_written": "NOS",
+        "price_as_written": "4200.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500049552.xlsx",
+          "sheet": "PO",
+          "row": 7,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ThinkPad T14 Gen 4 i5/16GB/512GB | 25 | NOS",
+        "description_as_written": "ThinkPad T14 Gen 4 i5/16GB/512GB",
+        "quantity": "25",
+        "unit_as_written": "NOS",
+        "price_as_written": "92000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500049552.xlsx",
+          "sheet": "PO",
+          "row": 8,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Pro Tower 400 G9 i3/8GB/512GB | 25 | NOS",
+        "description_as_written": "Pro Tower 400 G9 i3/8GB/512GB",
+        "quantity": "25",
+        "unit_as_written": "NOS",
+        "price_as_written": "42000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500049552.xlsx",
+          "sheet": "PO",
+          "row": 9,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco 24 port smart switch CBS250-24T-4G | 1 | NOS",
+        "description_as_written": "Cisco 24 port smart switch CBS250-24T-4G",
+        "quantity": "1",
+        "unit_as_written": "NOS",
+        "price_as_written": "32000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500049552.xlsx",
+          "sheet": "PO",
+          "row": 10,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TL-SG1008D 8-port switch | 12 | NOS",
+        "description_as_written": "TL-SG1008D 8-port switch",
+        "quantity": "12",
+        "unit_as_written": "NOS",
+        "price_as_written": "1600.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500049552.xlsx",
+          "sheet": "PO",
+          "row": 11,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR4 16GB SODIMM memory | 20 | NOS",
+        "description_as_written": "Crucial DDR4 16GB SODIMM memory",
+        "quantity": "20",
+        "unit_as_written": "NOS",
+        "price_as_written": "3300.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500049552.xlsx",
+          "sheet": "PO",
+          "row": 12,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "TL-SG1016D",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "T14G4-I5-16-512",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "CBS250-24T-4G",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1008D",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-16-L",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

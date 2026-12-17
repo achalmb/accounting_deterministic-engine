@@ -1,0 +1,147 @@
+{
+  "n": 88,
+  "file": "0088_formal_multi.eml",
+  "message_id": "<0088.523431477@mail.delhiinfra.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T17:02:54+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": "A-2070",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Samsung 32GB DDR4 ECC registered server RAM - 4 pcs",
+        "description_as_written": "Samsung 32GB DDR4 ECC registered server RAM",
+        "quantity": "4",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER605 router - 1 pc",
+        "description_as_written": "TP-Link Omada ER605 router",
+        "quantity": "1",
+        "unit_as_written": "pc",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell PowerEdge R550 server - 4",
+        "description_as_written": "Dell PowerEdge R550 server",
+        "quantity": "4",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Vostro 3520 laptop i5 16GB RAM 512GB SSD - 40",
+        "description_as_written": "Vostro 3520 laptop i5 16GB RAM 512GB SSD",
+        "quantity": "40",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Pro Tower 400 G9 i3/8GB/512GB - 20 nos.",
+        "description_as_written": "Pro Tower 400 G9 i3/8GB/512GB",
+        "quantity": "20",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop - 40",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop",
+        "quantity": "40",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "SAM-RDIMM-32",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-R550",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I5-16-512",
+      "qty": "40",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "40",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

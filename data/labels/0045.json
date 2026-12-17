@@ -1,0 +1,107 @@
+{
+  "n": 45,
+  "file": "0045_typos.eml",
+  "message_id": "<0045.106848195@mail.hisaragro.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T12:28:54+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": "582/2026-27",
+    "requested_delivery": "within 3 days",
+    "items": [
+      {
+        "source_text": "Qty 4 nos - Aruba JL682A swithc",
+        "description_as_written": "Aruba JL682A swithc",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 4 pcs - TP-Link 24 port gigabit rackmount switch TL-SG1024D",
+        "description_as_written": "TP-Link 24 port gigabit rackmount switch TL-SG1024D",
+        "quantity": "4",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 4 pcs - Kingston 32GB DDR5 destkop RAM",
+        "description_as_written": "Kingston 32GB DDR5 destkop RAM",
+        "quantity": "4",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 2 nos - ThinkPad E14 Gen 5 laptop i7 16GB RAM 512GB SSD",
+        "description_as_written": "ThinkPad E14 Gen 5 laptop i7 16GB RAM 512GB SSD",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "JL682A",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-32-D",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

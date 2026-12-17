@@ -1,0 +1,127 @@
+{
+  "n": 72,
+  "file": "0072_formal_multi.eml",
+  "message_id": "<0072.199886596@mail.gurugramtech.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T15:24:49+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Gurugram Tech Solutions Pvt Ltd",
+    "customer_gstin": "06EXDCG8935C1ZA",
+    "customer_po_number": "PO-7455",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Kingston 16GB DDR5 SODIMM RAM : 2 units",
+        "description_as_written": "Kingston 16GB DDR5 SODIMM RAM",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "PowerEdge R550 rack server : 3 pcs",
+        "description_as_written": "PowerEdge R550 rack server",
+        "quantity": "3",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR5 4800 MHz SODIMM RAM Crucial : 10 nos.",
+        "description_as_written": "16 GB DDR5 4800 MHz SODIMM RAM Crucial",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop : 40 nos.",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop",
+        "quantity": "40",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP Pro Tower 400 G9 Core i3 8 GB 512GB desktop : 2 nos.",
+        "description_as_written": "HP Pro Tower 400 G9 Core i3 8 GB 512GB desktop",
+        "quantity": "2",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-16-L",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-R550",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "40",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

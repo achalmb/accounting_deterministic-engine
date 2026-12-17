@@ -1,0 +1,67 @@
+{
+  "n": 69,
+  "file": "0069_one_liner.eml",
+  "message_id": "<0069.252872361@mail.noidasoft.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T14:55:21+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "ThinkSystem SR250 V2 rack server 3 pcs",
+        "description_as_written": "ThinkSystem SR250 V2 rack server",
+        "quantity": "3",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "40 units of ThinkPad E14 Gen 5 i7/16GB/512GB",
+        "description_as_written": "ThinkPad E14 Gen 5 i7/16GB/512GB",
+        "quantity": "40",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "SR250-V2",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "40",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

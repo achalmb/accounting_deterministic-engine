@@ -1,0 +1,127 @@
+{
+  "n": 70,
+  "file": "0070_word_numbers.eml",
+  "message_id": "<0070.864131026@mail.noidasoft.example>",
+  "category": "word_numbers",
+  "received_at": "2026-12-15T14:59:41+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": "09BVHCN4741C1ZC",
+    "customer_po_number": "A-2204",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Qty twenty five - 16 GB DDR4 3200 MHz desktop RAM Kingston",
+        "description_as_written": "16 GB DDR4 3200 MHz desktop RAM Kingston",
+        "quantity": "25",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty twenty units - Kingston 16GB DDR5 laptop RAM",
+        "description_as_written": "Kingston 16GB DDR5 laptop RAM",
+        "quantity": "20",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty ten pcs - Lenovo ThinkCentre M70t Gen 4 Core i5 16 GB 512GB desktop",
+        "description_as_written": "Lenovo ThinkCentre M70t Gen 4 Core i5 16 GB 512GB desktop",
+        "quantity": "10",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty twenty - ThinkCentre M70t Gen 4 desktop i7 16GB RAM 1TB SSD",
+        "description_as_written": "ThinkCentre M70t Gen 4 desktop i7 16GB RAM 1TB SSD",
+        "quantity": "20",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 2 dozen - HPE ProLiant DL380 Gen10 Plus server",
+        "description_as_written": "HPE ProLiant DL380 Gen10 Plus server",
+        "quantity": "2",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR4-16-D",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-L",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I7-16-1TB",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "DL380-G10P",
+      "qty": "24",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

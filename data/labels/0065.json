@@ -1,0 +1,42 @@
+{
+  "n": 65,
+  "file": "0065_amend_add_remove.eml",
+  "message_id": "<0065.355730504@mail.panipattextiles.example>",
+  "category": "amend_add_remove",
+  "received_at": "2026-12-15T14:45:53+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C004",
+  "revises_order_ref": "ORD-0007",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "PO-1158",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Add 5 units of Dell Latitude 5440 Core i5 16 GB 512GB laptop along with the same order.",
+        "action": "add_item",
+        "target_as_written": "Dell Latitude 5440 Core i5 16 GB 512GB laptop",
+        "old_qty_as_written": null,
+        "new_qty_as_written": "5",
+        "unit_as_written": "units"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "add_item",
+      "target_line_no": null,
+      "sku": "LAT5440-I5-16-512",
+      "old_qty": null,
+      "new_qty": "5"
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

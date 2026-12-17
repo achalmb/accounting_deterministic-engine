@@ -1,0 +1,42 @@
+{
+  "n": 10,
+  "file": "0010_amend_change_qty.eml",
+  "message_id": "<0010.653808250@mail.chdanalytics.example>",
+  "category": "amend_change_qty",
+  "received_at": "2026-12-15T09:29:56+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C008",
+  "revises_order_ref": "ORD-0015",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "863/2026-27",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Please change the ThinkPad E14 Gen 5 i7/16GB/512GB from 25 to 2 nos.",
+        "action": "change_qty",
+        "target_as_written": "ThinkPad E14 Gen 5 i7/16GB/512GB",
+        "old_qty_as_written": "25",
+        "new_qty_as_written": "2",
+        "unit_as_written": "nos"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "change_qty",
+      "target_line_no": 2,
+      "sku": "E14G5-I7-16-512",
+      "old_qty": "25",
+      "new_qty": "2"
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

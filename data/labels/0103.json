@@ -1,0 +1,64 @@
+{
+  "n": 103,
+  "file": "0103_paragraph_order.eml",
+  "message_id": "<0103.233699231@mail.panipattextiles.example>",
+  "category": "paragraph_order",
+  "received_at": "2026-12-15T12:27:14+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C004",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Panipat Textiles Ltd",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Dell Latitude 5440 i5 16GB 512GB, quantity ten",
+        "description_as_written": "Dell Latitude 5440 i5 16GB 512GB",
+        "quantity": "10",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "24 port TP-Link switch, 3 of them",
+        "description_as_written": "24 port TP-Link switch",
+        "quantity": "3",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "24 port TP-Link switch"
+  ]
+}

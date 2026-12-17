@@ -1,0 +1,147 @@
+{
+  "n": 30,
+  "file": "0030_xlsx_attachment.eml",
+  "message_id": "<0030.768637849@mail.noidasoft.example>",
+  "category": "xlsx_attachment",
+  "received_at": "2026-12-15T11:12:01+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": "PO-1049",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Aruba 24 port gigabit smart switch JL682A | 1 | NOS",
+        "description_as_written": "Aruba 24 port gigabit smart switch JL682A",
+        "quantity": "1",
+        "unit_as_written": "NOS",
+        "price_as_written": "38000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-1049.xlsx",
+          "sheet": "PO",
+          "row": 7,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR4 ECC server memory Dell | 2 | NOS",
+        "description_as_written": "16 GB DDR4 ECC server memory Dell",
+        "quantity": "2",
+        "unit_as_written": "NOS",
+        "price_as_written": "6500.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-1049.xlsx",
+          "sheet": "PO",
+          "row": 8,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Pro Tower 400 G9 desktop i5 16GB RAM 512GB SSD | 20 | NOS",
+        "description_as_written": "Pro Tower 400 G9 desktop i5 16GB RAM 512GB SSD",
+        "quantity": "20",
+        "unit_as_written": "NOS",
+        "price_as_written": "55000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-1049.xlsx",
+          "sheet": "PO",
+          "row": 9,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "C9200L-48T-4G 48-port switch | 2 | NOS",
+        "description_as_written": "C9200L-48T-4G 48-port switch",
+        "quantity": "2",
+        "unit_as_written": "NOS",
+        "price_as_written": "395000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-1049.xlsx",
+          "sheet": "PO",
+          "row": 10,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Pro Tower 400 G9 i3/8GB/512GB | 50 | NOS",
+        "description_as_written": "Pro Tower 400 G9 i3/8GB/512GB",
+        "quantity": "50",
+        "unit_as_written": "NOS",
+        "price_as_written": "42000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-1049.xlsx",
+          "sheet": "PO",
+          "row": 11,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR5 4800 MHz desktop RAM Crucial | 10 | NOS",
+        "description_as_written": "16 GB DDR5 4800 MHz desktop RAM Crucial",
+        "quantity": "10",
+        "unit_as_written": "NOS",
+        "price_as_written": "4400.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-1049.xlsx",
+          "sheet": "PO",
+          "row": 12,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "JL682A",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "DELL-ECC-16",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I5-16-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "C9200L-48T-4G",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-D",
+      "qty": "10",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,67 @@
+{
+  "n": 13,
+  "file": "0013_size_trap.eml",
+  "message_id": "<0013.174009197@mail.chdanalytics.example>",
+  "category": "size_trap",
+  "received_at": "2026-12-15T09:42:40+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C008",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Vostro 3520 i3 8 GB 512GB SSD - 20",
+        "description_as_written": "Vostro 3520 i3 8 GB 512GB SSD",
+        "quantity": "20",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "24 port Cisco switch CBS250-24T-4G qty 5",
+        "description_as_written": "24 port Cisco switch CBS250-24T-4G",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "VOS3520-I3-8-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "CBS250-24T-4G",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

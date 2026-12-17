@@ -1,0 +1,33 @@
+From: Neeraj Bhatia <it@fbdprecision.example>
+To: orders@javisystems.example
+Subject: Purchase Order PO-3303
+Date: Tue, 15 Dec 2026 13:14:21 +0530
+Message-ID: <0052.844597866@mail.fbdprecision.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==boundary-0052=="
+
+--==boundary-0052==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Sir,
+Please find attached our purchase order PO-3303. Kindly confirm and dispatch =
+at the earliest.
+
+Thanks & Regards,
+Neeraj Bhatia
+Faridabad Precision Components
+Mob: +91 72035 97528
+
+--==boundary-0052==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="PO_PO-3303.csv"
+Content-Type: text/csv; charset="utf-8"
+MIME-Version: 1.0
+
+U3IgTm8sSXRlbSBEZXNjcmlwdGlvbixRdHksVU9NLFJhdGUNCjEsQ3J1Y2lhbCBERFI1IDE2R0Ig
+ZGVza3RvcCBtZW1vcnksMjUsTk9TLDQ0MDAuMDANCjIsQ2lzY28gQzkyMDBMLTQ4VC00RyBzd2l0
+Y2gsMTAsTk9TLDM5NTAwMC4wMA0KMyxER1MtMTAyNEMgMjQtcG9ydCBzd2l0Y2gsNCxOT1MsNTkw
+MC4wMA0KNCxUTC1TRzEwMTZEIDE2LXBvcnQgc3dpdGNoLDQsTk9TLDQyMDAuMDANCg==
+
+--==boundary-0052==--

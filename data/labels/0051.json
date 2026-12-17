@@ -1,0 +1,127 @@
+{
+  "n": 51,
+  "file": "0051_csv_attachment.eml",
+  "message_id": "<0051.782837348@mail.jaipurinfotech.example>",
+  "category": "csv_attachment",
+  "received_at": "2026-12-15T12:56:15+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": "4500076088",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "PowerEdge R250 rack server | 3 | NOS",
+        "description_as_written": "PowerEdge R250 rack server",
+        "quantity": "3",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500076088.csv",
+          "sheet": null,
+          "row": 2,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 32GB desktop memory | 25 | NOS",
+        "description_as_written": "Crucial DDR5 32GB desktop memory",
+        "quantity": "25",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500076088.csv",
+          "sheet": null,
+          "row": 3,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Netgear Nighthawk RAX50 Wi-Fi 6 router | 2 | NOS",
+        "description_as_written": "Netgear Nighthawk RAX50 Wi-Fi 6 router",
+        "quantity": "2",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500076088.csv",
+          "sheet": null,
+          "row": 4,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ProLiant ML30 Gen10 Plus tower server | 4 | NOS",
+        "description_as_written": "ProLiant ML30 Gen10 Plus tower server",
+        "quantity": "4",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500076088.csv",
+          "sheet": null,
+          "row": 5,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 Core i5 16 GB 512GB desktop | 25 | NOS",
+        "description_as_written": "Dell OptiPlex 7010 Core i5 16 GB 512GB desktop",
+        "quantity": "25",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500076088.csv",
+          "sheet": null,
+          "row": 6,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "PE-R250",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-D",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "RAX50",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "ML30-G10P",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-16-512",
+      "qty": "25",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

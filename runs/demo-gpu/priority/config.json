@@ -1,0 +1,19 @@
+{
+  "engine": {
+    "det_workers": 2,
+    "llm_workers": 1,
+    "aging_step": 120.0,
+    "scheduler": "priority",
+    "time_scale": 0.1,
+    "max_llm_attempts": 3,
+    "backoff": 5.0,
+    "force_llm_share": 0.3
+  },
+  "llm": "mock",
+  "profile": "gpu",
+  "mock_errors": 0.1,
+  "transport_fail": 0.1,
+  "mock_seed": 7,
+  "data": "/home/achal/Documents/PO system/data",
+  "started": "2026-12-16T15:58:27"
+}

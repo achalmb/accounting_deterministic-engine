@@ -1,0 +1,67 @@
+{
+  "n": 1,
+  "file": "0001_repeat_order.eml",
+  "message_id": "<0001.713682070@mail.gurugramtech.example>",
+  "category": "repeat_order",
+  "received_at": "2026-12-15T09:01:23+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "57/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Please repeat our last order",
+        "description_as_written": "Crucial 8GB DDR4 3200MHz Desktop Memory",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0002"
+        }
+      },
+      {
+        "source_text": "Please repeat our last order",
+        "description_as_written": "TP-Link JetStream TL-SG3428 24-Port Gigabit L2+ Managed Switch",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0002"
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR4-8-D",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG3428",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

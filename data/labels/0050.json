@@ -1,0 +1,107 @@
+{
+  "n": 50,
+  "file": "0050_xlsx_attachment.eml",
+  "message_id": "<0050.471969615@mail.noidasoft.example>",
+  "category": "xlsx_attachment",
+  "received_at": "2026-12-15T12:51:50+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": "PO-9835",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Kingston 32GB DDR5 desktop RAM | 100 | NOS",
+        "description_as_written": "Kingston 32GB DDR5 desktop RAM",
+        "quantity": "100",
+        "unit_as_written": "NOS",
+        "price_as_written": "8800.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-9835.xlsx",
+          "sheet": "PO",
+          "row": 7,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ThinkPad E14 Gen 5 i7/16GB/512GB | 5 | NOS",
+        "description_as_written": "ThinkPad E14 Gen 5 i7/16GB/512GB",
+        "quantity": "5",
+        "unit_as_written": "NOS",
+        "price_as_written": "78000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-9835.xlsx",
+          "sheet": "PO",
+          "row": 8,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER605 router | 10 | NOS",
+        "description_as_written": "TP-Link Omada ER605 router",
+        "quantity": "10",
+        "unit_as_written": "NOS",
+        "price_as_written": "6500.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-9835.xlsx",
+          "sheet": "PO",
+          "row": 9,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "OptiPlex 7010 i5/8GB/512GB | 25 | NOS",
+        "description_as_written": "OptiPlex 7010 i5/8GB/512GB",
+        "quantity": "25",
+        "unit_as_written": "NOS",
+        "price_as_written": "56000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-9835.xlsx",
+          "sheet": "PO",
+          "row": 10,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-32-D",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-8-512",
+      "qty": "25",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

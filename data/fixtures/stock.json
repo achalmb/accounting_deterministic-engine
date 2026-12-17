@@ -1,0 +1,322 @@
+[
+  {
+    "sku": "OPT7010-I5-8-512",
+    "on_hand": "1",
+    "reserved": "0"
+  },
+  {
+    "sku": "OPT7010-I5-16-512",
+    "on_hand": "24",
+    "reserved": "0"
+  },
+  {
+    "sku": "OPT7010-I7-16-512",
+    "on_hand": "56",
+    "reserved": "5"
+  },
+  {
+    "sku": "HP400G9-I3-8-512",
+    "on_hand": "51",
+    "reserved": "3"
+  },
+  {
+    "sku": "HP400G9-I5-16-512",
+    "on_hand": "49",
+    "reserved": "1"
+  },
+  {
+    "sku": "M70T-I5-16-512",
+    "on_hand": "4",
+    "reserved": "0"
+  },
+  {
+    "sku": "M70T-I7-16-1TB",
+    "on_hand": "47",
+    "reserved": "4"
+  },
+  {
+    "sku": "LAT5440-I5-8-512",
+    "on_hand": "34",
+    "reserved": "1"
+  },
+  {
+    "sku": "LAT5440-I5-16-512",
+    "on_hand": "25",
+    "reserved": "0"
+  },
+  {
+    "sku": "LAT5440-I7-16-512",
+    "on_hand": "29",
+    "reserved": "2"
+  },
+  {
+    "sku": "VOS3520-I3-8-512",
+    "on_hand": "7",
+    "reserved": "0"
+  },
+  {
+    "sku": "VOS3520-I5-16-512",
+    "on_hand": "58",
+    "reserved": "3"
+  },
+  {
+    "sku": "PB440G10-I5-16-512",
+    "on_hand": "55",
+    "reserved": "0"
+  },
+  {
+    "sku": "PB440G10-I7-16-1TB",
+    "on_hand": "27",
+    "reserved": "2"
+  },
+  {
+    "sku": "EB840G10-I7-16-512",
+    "on_hand": "37",
+    "reserved": "2"
+  },
+  {
+    "sku": "E14G5-I5-16-512",
+    "on_hand": "7",
+    "reserved": "0"
+  },
+  {
+    "sku": "E14G5-I7-16-512",
+    "on_hand": "36",
+    "reserved": "1"
+  },
+  {
+    "sku": "T14G4-I5-16-512",
+    "on_hand": "26",
+    "reserved": "2"
+  },
+  {
+    "sku": "T14G4-I7-32-1TB",
+    "on_hand": "4",
+    "reserved": "0"
+  },
+  {
+    "sku": "PE-T150",
+    "on_hand": "30",
+    "reserved": "0"
+  },
+  {
+    "sku": "PE-R250",
+    "on_hand": "51",
+    "reserved": "0"
+  },
+  {
+    "sku": "PE-R550",
+    "on_hand": "6",
+    "reserved": "0"
+  },
+  {
+    "sku": "DL20-G10P",
+    "on_hand": "4",
+    "reserved": "0"
+  },
+  {
+    "sku": "ML30-G10P",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "DL380-G10P",
+    "on_hand": "24",
+    "reserved": "2"
+  },
+  {
+    "sku": "SR250-V2",
+    "on_hand": "28",
+    "reserved": "2"
+  },
+  {
+    "sku": "C1111-4P",
+    "on_hand": "55",
+    "reserved": "1"
+  },
+  {
+    "sku": "RV340",
+    "on_hand": "7",
+    "reserved": "0"
+  },
+  {
+    "sku": "ER605",
+    "on_hand": "32",
+    "reserved": "2"
+  },
+  {
+    "sku": "ER7206",
+    "on_hand": "43",
+    "reserved": "3"
+  },
+  {
+    "sku": "ARCHER-AX55",
+    "on_hand": "48",
+    "reserved": "0"
+  },
+  {
+    "sku": "RB750GR3",
+    "on_hand": "2",
+    "reserved": "0"
+  },
+  {
+    "sku": "RAX50",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "C9200L-24T-4G",
+    "on_hand": "170",
+    "reserved": "7"
+  },
+  {
+    "sku": "C9200L-48T-4G",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "CBS250-24T-4G",
+    "on_hand": "35",
+    "reserved": "1"
+  },
+  {
+    "sku": "CBS350-24P-4G",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "TL-SG1008D",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "TL-SG1016D",
+    "on_hand": "151",
+    "reserved": "7"
+  },
+  {
+    "sku": "TL-SG1024D",
+    "on_hand": "8",
+    "reserved": "0"
+  },
+  {
+    "sku": "TL-SG3428",
+    "on_hand": "166",
+    "reserved": "15"
+  },
+  {
+    "sku": "DGS-1008A",
+    "on_hand": "8",
+    "reserved": "0"
+  },
+  {
+    "sku": "DGS-1024C",
+    "on_hand": "2",
+    "reserved": "0"
+  },
+  {
+    "sku": "GS308",
+    "on_hand": "125",
+    "reserved": "7"
+  },
+  {
+    "sku": "JL682A",
+    "on_hand": "33",
+    "reserved": "0"
+  },
+  {
+    "sku": "KIN-DDR4-8-D",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "KIN-DDR4-16-D",
+    "on_hand": "47",
+    "reserved": "1"
+  },
+  {
+    "sku": "KIN-DDR4-8-L",
+    "on_hand": "8",
+    "reserved": "0"
+  },
+  {
+    "sku": "KIN-DDR4-16-L",
+    "on_hand": "91",
+    "reserved": "7"
+  },
+  {
+    "sku": "KIN-DDR5-16-D",
+    "on_hand": "2",
+    "reserved": "0"
+  },
+  {
+    "sku": "KIN-DDR5-32-D",
+    "on_hand": "160",
+    "reserved": "3"
+  },
+  {
+    "sku": "KIN-DDR5-16-L",
+    "on_hand": "0",
+    "reserved": "0"
+  },
+  {
+    "sku": "KIN-DDR5-32-L",
+    "on_hand": "23",
+    "reserved": "0"
+  },
+  {
+    "sku": "CRU-DDR4-8-D",
+    "on_hand": "80",
+    "reserved": "2"
+  },
+  {
+    "sku": "CRU-DDR4-16-D",
+    "on_hand": "143",
+    "reserved": "3"
+  },
+  {
+    "sku": "CRU-DDR4-8-L",
+    "on_hand": "35",
+    "reserved": "1"
+  },
+  {
+    "sku": "CRU-DDR4-16-L",
+    "on_hand": "119",
+    "reserved": "4"
+  },
+  {
+    "sku": "CRU-DDR5-16-D",
+    "on_hand": "136",
+    "reserved": "4"
+  },
+  {
+    "sku": "CRU-DDR5-32-D",
+    "on_hand": "162",
+    "reserved": "15"
+  },
+  {
+    "sku": "CRU-DDR5-16-L",
+    "on_hand": "5",
+    "reserved": "0"
+  },
+  {
+    "sku": "CRU-DDR5-32-L",
+    "on_hand": "168",
+    "reserved": "1"
+  },
+  {
+    "sku": "SAM-RDIMM-32",
+    "on_hand": "34",
+    "reserved": "0"
+  },
+  {
+    "sku": "SAM-RDIMM-64",
+    "on_hand": "148",
+    "reserved": "14"
+  },
+  {
+    "sku": "DELL-ECC-16",
+    "on_hand": "60",
+    "reserved": "0"
+  }
+]

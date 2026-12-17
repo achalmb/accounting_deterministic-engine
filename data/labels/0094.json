@@ -1,0 +1,127 @@
+{
+  "n": 94,
+  "file": "0094_typos.eml",
+  "message_id": "<0094.811293744@mail.gurugramtech.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T17:19:18+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Gurugram Tech Solutions Pvt Ltd",
+    "customer_gstin": "06EXDCG8935C1ZA",
+    "customer_po_number": "940/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Qty 1 unit - Cisoc CBS350-24P-4G switch",
+        "description_as_written": "Cisoc CBS350-24P-4G switch",
+        "quantity": "1",
+        "unit_as_written": "unit",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 20 pcs - Dell Latitude 5440 i7 16GB 512GB",
+        "description_as_written": "Dell Latitude 5440 i7 16GB 512GB",
+        "quantity": "20",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 20 - Dell Vosrto 3520 i5 16GB 512GB",
+        "description_as_written": "Dell Vosrto 3520 i5 16GB 512GB",
+        "quantity": "20",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 4 units - Kingston DDR5 16GB desktop memory",
+        "description_as_written": "Kingston DDR5 16GB desktop memory",
+        "quantity": "4",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 100 units - 16 GB DDR5 4800 MHz SODIMM RAM Cruical",
+        "description_as_written": "16 GB DDR5 4800 MHz SODIMM RAM Cruical",
+        "quantity": "100",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CBS350-24P-4G",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I7-16-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I5-16-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "100",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

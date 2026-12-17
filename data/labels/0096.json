@@ -1,0 +1,129 @@
+{
+  "n": 96,
+  "file": "0096_price_in_email.eml",
+  "message_id": "<0096.354231714@mail.delhiinfra.example>",
+  "category": "price_in_email",
+  "received_at": "2026-12-15T17:34:51+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": "861/2026-27",
+    "requested_delivery": "on or before 24-12-2026",
+    "items": [
+      {
+        "source_text": "5 Pro Tower 400 G9 i3/8GB/512GB @ Rs 37800.00 each",
+        "description_as_written": "Pro Tower 400 G9 i3/8GB/512GB",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": "37800.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "10 nos. 32 GB DDR4 ECC registered server memory Samsung @ Rs 8550.00 each",
+        "description_as_written": "32 GB DDR4 ECC registered server memory Samsung",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": "8550.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "10 nos. HP ProBook 440 G10 i7 16GB 1TB",
+        "description_as_written": "HP ProBook 440 G10 i7 16GB 1TB",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "1 unit TP-Link 8 port gigabit desktop switch TL-SG1008D",
+        "description_as_written": "TP-Link 8 port gigabit desktop switch TL-SG1008D",
+        "quantity": "1",
+        "unit_as_written": "unit",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "100 nos Crucial 8GB DDR4 desktop RAM",
+        "description_as_written": "Crucial 8GB DDR4 desktop RAM",
+        "quantity": "100",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "SAM-RDIMM-32",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "PB440G10-I7-16-1TB",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1008D",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-8-D",
+      "qty": "100",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "price_differs_from_list"
+  ],
+  "expected_held": []
+}

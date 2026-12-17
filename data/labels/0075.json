@@ -1,0 +1,107 @@
+{
+  "n": 75,
+  "file": "0075_multi_item_sentence.eml",
+  "message_id": "<0075.658087211@mail.chdanalytics.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T15:40:01+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C008",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Chandigarh Analytics Pvt Ltd",
+    "customer_gstin": null,
+    "customer_po_number": "A-1126",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "dev machine 25",
+        "description_as_written": "dev machine",
+        "quantity": "25",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "1 pc of Cisco RV RV340 router",
+        "description_as_written": "Cisco RV RV340 router",
+        "quantity": "1",
+        "unit_as_written": "pc",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "1 pc of HP EliteBook 840 G10 i7 16GB 512GB",
+        "description_as_written": "HP EliteBook 840 G10 i7 16GB 512GB",
+        "quantity": "1",
+        "unit_as_written": "pc",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "2 units of Aruba JL682A switch",
+        "description_as_written": "Aruba JL682A switch",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "T14G4-I7-32-1TB",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "RV340",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "JL682A",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,59 @@
+{
+  "n": 112,
+  "file": "0112_unknown_items.eml",
+  "message_id": "<0112.300618881@mail.noidasoft.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T17:13:55+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "15 office chairs",
+        "description_as_written": "office chairs",
+        "quantity": "15",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "4 whiteboards",
+        "description_as_written": "whiteboards",
+        "quantity": "4",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "office chairs",
+    "whiteboards"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "n": 68,
+  "file": "0068_price_in_email.eml",
+  "message_id": "<0068.164311845@mail.panipattextiles.example>",
+  "category": "price_in_email",
+  "received_at": "2026-12-15T14:54:05+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C004",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Panipat Textiles Ltd",
+    "customer_gstin": "06KIEFP3527Y1ZN",
+    "customer_po_number": "A-9755",
+    "requested_delivery": "by 20 Dec",
+    "items": [
+      {
+        "source_text": "100 Crucial DDR4 16GB desktop memory @ Rs 2880.00 each",
+        "description_as_written": "Crucial DDR4 16GB desktop memory",
+        "quantity": "100",
+        "unit_as_written": null,
+        "price_as_written": "2880.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "100 pcs Kingston 16GB DDR4 laptop RAM @ Rs 3060.00 each",
+        "description_as_written": "Kingston 16GB DDR4 laptop RAM",
+        "quantity": "100",
+        "unit_as_written": "pcs",
+        "price_as_written": "3060.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "2 Dell Latitude 5440 Core i7 16 GB 512GB laptop",
+        "description_as_written": "Dell Latitude 5440 Core i7 16 GB 512GB laptop",
+        "quantity": "2",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "25 nos. Crucial 16GB DDR5 desktop RAM",
+        "description_as_written": "Crucial 16GB DDR5 desktop RAM",
+        "quantity": "25",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR4-16-D",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I7-16-512",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-D",
+      "qty": "25",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "price_differs_from_list"
+  ],
+  "expected_held": []
+}

@@ -1,0 +1,42 @@
+{
+  "n": 86,
+  "file": "0086_cancellation.eml",
+  "message_id": "<0086.784205125@mail.karnalpublicschool.example>",
+  "category": "cancellation",
+  "received_at": "2026-12-15T16:51:40+05:30",
+  "expected_priority": 0,
+  "expected_intent": "cancellation",
+  "expected_customer_id": "C003",
+  "revises_order_ref": "ORD-0006",
+  "extracted": {
+    "intent": "cancellation",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "55/2026-27",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Kindly cancel this order (ORD-0006). Sorry for the trouble.",
+        "action": "cancel_order",
+        "target_as_written": null,
+        "old_qty_as_written": null,
+        "new_qty_as_written": null,
+        "unit_as_written": null
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "cancel_order",
+      "target_line_no": null,
+      "sku": null,
+      "old_qty": null,
+      "new_qty": null
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

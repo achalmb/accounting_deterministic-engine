@@ -1,0 +1,42 @@
+{
+  "n": 18,
+  "file": "0018_amend_change_qty.eml",
+  "message_id": "<0018.451436694@mail.noidasoft.example>",
+  "category": "amend_change_qty",
+  "received_at": "2026-12-15T10:14:06+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C007",
+  "revises_order_ref": "ORD-0013",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "4500010221",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Not 1 pc, please make it 2 pcs.",
+        "action": "change_qty",
+        "target_as_written": null,
+        "old_qty_as_written": "1",
+        "new_qty_as_written": "2",
+        "unit_as_written": "pcs"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "change_qty",
+      "target_line_no": 2,
+      "sku": "DL380-G10P",
+      "old_qty": "1",
+      "new_qty": "2"
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

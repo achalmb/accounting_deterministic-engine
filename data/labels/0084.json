@@ -1,0 +1,87 @@
+{
+  "n": 84,
+  "file": "0084_multi_item_sentence.eml",
+  "message_id": "<0084.642698931@mail.panipattextiles.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T16:43:42+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C004",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Panipat Textiles Ltd",
+    "customer_gstin": null,
+    "customer_po_number": "185/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "2 units 32 GB DDR5 4800 MHz desktop RAM Kingston",
+        "description_as_written": "32 GB DDR5 4800 MHz desktop RAM Kingston",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ThinkCentre M70t Gen 4 i5/16GB/512GB 25 nos.",
+        "description_as_written": "ThinkCentre M70t Gen 4 i5/16GB/512GB",
+        "quantity": "25",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "8 GB DDR4 3200 MHz SODIMM RAM Crucial 2 nos.",
+        "description_as_written": "8 GB DDR4 3200 MHz SODIMM RAM Crucial",
+        "quantity": "2",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-32-D",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I5-16-512",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-8-L",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

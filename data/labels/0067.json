@@ -1,0 +1,42 @@
+{
+  "n": 67,
+  "file": "0067_amend_add_remove.eml",
+  "message_id": "<0067.628311983@mail.noidasoft.example>",
+  "category": "amend_add_remove",
+  "received_at": "2026-12-15T14:50:55+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C007",
+  "revises_order_ref": "ORD-0014",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "692/2026-27",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Please also add 2 nos Kingston DDR5 32GB laptop memory to this order.",
+        "action": "add_item",
+        "target_as_written": "Kingston DDR5 32GB laptop memory",
+        "old_qty_as_written": null,
+        "new_qty_as_written": "2",
+        "unit_as_written": "nos"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "add_item",
+      "target_line_no": null,
+      "sku": "KIN-DDR5-32-L",
+      "old_qty": null,
+      "new_qty": "2"
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

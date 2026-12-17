@@ -1,0 +1,47 @@
+{
+  "n": 76,
+  "file": "0076_one_liner.eml",
+  "message_id": "<0076.543516366@mail.chdanalytics.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T15:44:53+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C008",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "PO-7464",
+    "requested_delivery": "urgently",
+    "items": [
+      {
+        "source_text": "40 ThinkPad T14 Gen 4 i7/32GB/1TB",
+        "description_as_written": "ThinkPad T14 Gen 4 i7/32GB/1TB",
+        "quantity": "40",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "T14G4-I7-32-1TB",
+      "qty": "40",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,67 @@
+{
+  "n": 57,
+  "file": "0057_size_trap.eml",
+  "message_id": "<0057.805774632@mail.gurugramtech.example>",
+  "category": "size_trap",
+  "received_at": "2026-12-15T13:42:53+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "EliteBook 840 G10 i7 16 GB 512GB SSD - 5",
+        "description_as_written": "EliteBook 840 G10 i7 16 GB 512GB SSD",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston 16 GB DDR4 3200 MHz laptop RAM 10 nos",
+        "description_as_written": "Kingston 16 GB DDR4 3200 MHz laptop RAM",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "10",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

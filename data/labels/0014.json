@@ -1,0 +1,47 @@
+{
+  "n": 14,
+  "file": "0014_one_liner.eml",
+  "message_id": "<0014.599391065@mail.panipattextiles.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T09:45:09+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C004",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "4500014373",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Lenovo ThinkPad T14 Gen 4 i5 16GB 512GB 25 nos",
+        "description_as_written": "Lenovo ThinkPad T14 Gen 4 i5 16GB 512GB",
+        "quantity": "25",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "T14G4-I5-16-512",
+      "qty": "25",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

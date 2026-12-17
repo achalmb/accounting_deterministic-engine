@@ -1,0 +1,67 @@
+{
+  "n": 101,
+  "file": "0101_paragraph_order.eml",
+  "message_id": "<0101.850813688@mail.gurugramtech.example>",
+  "category": "paragraph_order",
+  "received_at": "2026-12-15T10:41:24+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Gurugram Tech Solutions Pvt Ltd",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "10 Dell Latitude 5440 i5 16GB 512GB laptops",
+        "description_as_written": "Dell Latitude 5440 i5 16GB 512GB laptops",
+        "quantity": "10",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "5 TP-Link TL-SG1024D switches",
+        "description_as_written": "TP-Link TL-SG1024D switches",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

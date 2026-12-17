@@ -1,0 +1,69 @@
+{
+  "n": 37,
+  "file": "0037_unknown_sender.eml",
+  "message_id": "<0037.933101205@mail.coastalship.example>",
+  "category": "unknown_sender",
+  "received_at": "2026-12-15T11:52:46+05:30",
+  "expected_priority": 2,
+  "expected_intent": "order",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Coastal Shipping Services",
+    "customer_gstin": "27RUBFC8584B1ZW",
+    "customer_po_number": "A-1990",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "ThinkCentre M70t Gen 4 desktop i7 16GB RAM 1TB SSD x 50 pcs",
+        "description_as_written": "ThinkCentre M70t Gen 4 desktop i7 16GB RAM 1TB SSD",
+        "quantity": "50",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 i5 8GB 512GB x 50 pcs",
+        "description_as_written": "Dell OptiPlex 7010 i5 8GB 512GB",
+        "quantity": "50",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "M70T-I7-16-1TB",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-8-512",
+      "qty": "50",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "customer_unresolved"
+  ],
+  "expected_held": []
+}

@@ -1,0 +1,204 @@
+{
+  "makespan": 636.63,
+  "status": {
+    "drafted": 112,
+    "ignored": 9
+  },
+  "paths": {
+    "repeat": 4,
+    "parser": 59,
+    "llm": 38,
+    "ignored": 9,
+    "table": 11
+  },
+  "done_by_priority": {
+    "P0": {
+      "n": 14,
+      "p50": 0.17,
+      "p95": 30.29,
+      "max": 52.45
+    },
+    "P1": {
+      "n": 92,
+      "p50": 0.13,
+      "p95": 54.57,
+      "max": 64.49
+    },
+    "P2": {
+      "n": 6,
+      "p50": 0.12,
+      "p95": 24.98,
+      "max": 33.26
+    },
+    "P3": {
+      "n": 9,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    }
+  },
+  "wait_by_priority": {
+    "P0": {
+      "n": 14,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "P1": {
+      "n": 92,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "P2": {
+      "n": 6,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "P3": {
+      "n": 9,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    }
+  },
+  "llm_wait": {
+    "P0": {
+      "n": 4,
+      "p50": 8.73,
+      "p95": 36.12,
+      "max": 40.78
+    },
+    "P1": {
+      "n": 33,
+      "p50": 11.54,
+      "p95": 45.06,
+      "max": 50.0
+    },
+    "P2": {
+      "n": 1,
+      "p50": 20.47,
+      "p95": 20.47,
+      "max": 20.47
+    }
+  },
+  "utilisation": {
+    "det": 0.01,
+    "llm": 0.76
+  },
+  "llm_calls": 44,
+  "retries": 6,
+  "llm_calls_shared": 0,
+  "stages_by_priority": {
+    "P0": {
+      "det_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "parse": {
+        "mean": 0.07,
+        "p95": 0.07
+      },
+      "llm_wait": {
+        "mean": 4.16,
+        "p95": 20.57
+      },
+      "llm_call": {
+        "mean": 2.79,
+        "p95": 10.41
+      },
+      "finalise_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "finalise": {
+        "mean": 0.1,
+        "p95": 0.11
+      }
+    },
+    "P1": {
+      "det_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "parse": {
+        "mean": 0.08,
+        "p95": 0.1
+      },
+      "llm_wait": {
+        "mean": 6.65,
+        "p95": 38.63
+      },
+      "llm_call": {
+        "mean": 4.7,
+        "p95": 14.42
+      },
+      "finalise_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "finalise": {
+        "mean": 0.06,
+        "p95": 0.12
+      }
+    },
+    "P2": {
+      "det_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "parse": {
+        "mean": 0.08,
+        "p95": 0.09
+      },
+      "llm_wait": {
+        "mean": 3.41,
+        "p95": 15.35
+      },
+      "llm_call": {
+        "mean": 2.1,
+        "p95": 9.46
+      },
+      "finalise_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "finalise": {
+        "mean": 0.04,
+        "p95": 0.08
+      }
+    },
+    "P3": {
+      "det_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "parse": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "llm_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "llm_call": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "finalise_wait": {
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "finalise": {
+        "mean": 0.0,
+        "p95": 0.0
+      }
+    }
+  },
+  "real_seconds": 63.66,
+  "emails": 121,
+  "finished": true,
+  "dead_letters": [],
+  "not_terminal": []
+}

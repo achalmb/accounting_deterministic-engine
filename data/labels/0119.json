@@ -1,0 +1,64 @@
+{
+  "n": 119,
+  "file": "0119_unknown_items.eml",
+  "message_id": "<0119.243733890@mail.noidasoft.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T10:23:29+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Dell Latitude 7440 i7 16GB 512GB - 4 nos",
+        "description_as_written": "Dell Latitude 7440 i7 16GB 512GB",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link TL-SG1024D - 2 nos",
+        "description_as_written": "TP-Link TL-SG1024D",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "TL-SG1024D",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "7440"
+  ]
+}

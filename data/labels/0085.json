@@ -1,0 +1,127 @@
+{
+  "n": 85,
+  "file": "0085_typos.eml",
+  "message_id": "<0085.243359401@mail.fbdprecision.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T16:44:03+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C002",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Faridabad Precision Components",
+    "customer_gstin": null,
+    "customer_po_number": "A-9482",
+    "requested_delivery": "by Friday",
+    "items": [
+      {
+        "source_text": "25 units 32 GB DDR5 4800 MHz desktop RAM Knigston",
+        "description_as_written": "32 GB DDR5 4800 MHz desktop RAM Knigston",
+        "quantity": "25",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "5 pcs TL-SG3428 24-port switch",
+        "description_as_written": "TL-SG3428 24-port switch",
+        "quantity": "5",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "5 pcs iCsco CBS250-24T-4G switch",
+        "description_as_written": "iCsco CBS250-24T-4G switch",
+        "quantity": "5",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "1 unit MikroTik hEX RB750Gr3 router",
+        "description_as_written": "MikroTik hEX RB750Gr3 router",
+        "quantity": "1",
+        "unit_as_written": "unit",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "20 HP EliteBook 840 G10 Core i7 16 GB 512GB alptop",
+        "description_as_written": "HP EliteBook 840 G10 Core i7 16 GB 512GB alptop",
+        "quantity": "20",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-32-D",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG3428",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "CBS250-24T-4G",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "RB750GR3",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

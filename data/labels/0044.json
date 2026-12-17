@@ -1,0 +1,107 @@
+{
+  "n": 44,
+  "file": "0044_typos.eml",
+  "message_id": "<0044.261669421@mail.gurugramtech.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T12:28:23+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Gurugram Tech Solutions Pvt Ltd",
+    "customer_gstin": "06EXDCG8935C1ZA",
+    "customer_po_number": "PO-4941",
+    "requested_delivery": "urgently",
+    "items": [
+      {
+        "source_text": "TL-SG1008D 8-port swicth - 5 nos",
+        "description_as_written": "TL-SG1008D 8-port swicth",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR4 16GB desktop memory - 20 units",
+        "description_as_written": "Crucial DDR4 16GB desktop memory",
+        "quantity": "20",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dlel OptiPlex 7010 Core i5 8 GB 512GB desktop - 2 units",
+        "description_as_written": "Dlel OptiPlex 7010 Core i5 8 GB 512GB desktop",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston 8GB DDR4 desktop RAM - 50 nos",
+        "description_as_written": "Kingston 8GB DDR4 desktop RAM",
+        "quantity": "50",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "TL-SG1008D",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-16-D",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-8-512",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-D",
+      "qty": "50",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

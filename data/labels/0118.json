@@ -1,0 +1,59 @@
+{
+  "n": 118,
+  "file": "0118_unknown_items.eml",
+  "message_id": "<0118.677898986@mail.hisaragro.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T15:52:41+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "5 Cisco routers",
+        "description_as_written": "Cisco routers",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "5 UPS units",
+        "description_as_written": "UPS units",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "Cisco routers",
+    "UPS"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "n": 59,
+  "file": "0059_inquiry.eml",
+  "message_id": "<0059.892510222@mail.delhiinfra.example>",
+  "category": "inquiry",
+  "received_at": "2026-12-15T13:55:02+05:30",
+  "expected_priority": 3,
+  "expected_intent": "inquiry",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "inquiry",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

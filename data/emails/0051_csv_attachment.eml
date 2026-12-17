@@ -1,0 +1,34 @@
+From: Vivek Agarwal <stores@jaipurinfotech.example>
+To: orders@javisystems.example
+Subject: Purchase Order 4500076088
+Date: Tue, 15 Dec 2026 12:56:15 +0530
+Message-ID: <0051.782837348@mail.jaipurinfotech.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==boundary-0051=="
+
+--==boundary-0051==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Sir,
+Please find attached our purchase order 4500076088. Kindly confirm and dispat=
+ch at the earliest.
+
+Regards,
+Vivek Agarwal
+Jaipur Infotech
+Mob: +91 83134 97720
+
+--==boundary-0051==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="PO_4500076088.csv"
+Content-Type: text/csv; charset="utf-8"
+MIME-Version: 1.0
+
+Uy5ObyxEZXNjcmlwdGlvbixRdWFudGl0eSxVbml0DQoxLFBvd2VyRWRnZSBSMjUwIHJhY2sgc2Vy
+dmVyLDMsTk9TDQoyLENydWNpYWwgRERSNSAzMkdCIGRlc2t0b3AgbWVtb3J5LDI1LE5PUw0KMyxO
+ZXRnZWFyIE5pZ2h0aGF3ayBSQVg1MCBXaS1GaSA2IHJvdXRlciwyLE5PUw0KNCxQcm9MaWFudCBN
+TDMwIEdlbjEwIFBsdXMgdG93ZXIgc2VydmVyLDQsTk9TDQo1LERlbGwgT3B0aVBsZXggNzAxMCBD
+b3JlIGk1IDE2IEdCIDUxMkdCIGRlc2t0b3AsMjUsTk9TDQo=
+
+--==boundary-0051==--

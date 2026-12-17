@@ -1,0 +1,107 @@
+{
+  "n": 21,
+  "file": "0021_formal_multi.eml",
+  "message_id": "<0021.590427473@mail.karnalpublicschool.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T10:24:57+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C003",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Karnal Public School",
+    "customer_gstin": null,
+    "customer_po_number": "247/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "small switch - 12 pcs",
+        "description_as_written": "small switch",
+        "quantity": "12",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "PowerEdge R250 rack server - 2 nos.",
+        "description_as_written": "PowerEdge R250 rack server",
+        "quantity": "2",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 i5 8GB 512GB - 25 pcs",
+        "description_as_written": "Dell OptiPlex 7010 i5 8GB 512GB",
+        "quantity": "25",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "32 GB DDR5 4800 MHz laptop RAM Kingston - 100 pcs",
+        "description_as_written": "32 GB DDR5 4800 MHz laptop RAM Kingston",
+        "quantity": "100",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "TL-SG1008D",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-R250",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-8-512",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-32-L",
+      "qty": "100",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

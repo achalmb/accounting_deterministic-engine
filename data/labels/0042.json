@@ -1,0 +1,147 @@
+{
+  "n": 42,
+  "file": "0042_price_in_email.eml",
+  "message_id": "<0042.954670083@mail.jaipurinfotech.example>",
+  "category": "price_in_email",
+  "received_at": "2026-12-15T12:16:33+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": "A-4232",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "TP-Link ER7206 router x 2 pcs @ Rs 13500.00 each",
+        "description_as_written": "TP-Link ER7206 router",
+        "quantity": "2",
+        "unit_as_written": "pcs",
+        "price_as_written": "13500.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston DDR5 16GB SODIMM memory x 100 nos @ Rs 4600.00 each",
+        "description_as_written": "Kingston DDR5 16GB SODIMM memory",
+        "quantity": "100",
+        "unit_as_written": "nos",
+        "price_as_written": "4600.00",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo SR250 V2 16GB server x 1",
+        "description_as_written": "Lenovo SR250 V2 16GB server",
+        "quantity": "1",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link TL-SG3428 switch x 4 units",
+        "description_as_written": "TP-Link TL-SG3428 switch",
+        "quantity": "4",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Vostro 3520 laptop i5 16GB RAM 512GB SSD x 10 nos",
+        "description_as_written": "Vostro 3520 laptop i5 16GB RAM 512GB SSD",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 16GB SODIMM memory x 100 nos.",
+        "description_as_written": "Crucial DDR5 16GB SODIMM memory",
+        "quantity": "100",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "ER7206",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "SR250-V2",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG3428",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "100",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

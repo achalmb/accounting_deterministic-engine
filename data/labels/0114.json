@@ -1,0 +1,59 @@
+{
+  "n": 114,
+  "file": "0114_unknown_items.eml",
+  "message_id": "<0114.224977579@mail.delhiinfra.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T17:33:36+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "5 Dell P2422H monitors",
+        "description_as_written": "Dell P2422H monitors",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "2 HP LaserJet printers",
+        "description_as_written": "HP LaserJet printers",
+        "quantity": "2",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "P2422H",
+    "LaserJet"
+  ]
+}

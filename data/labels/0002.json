@@ -1,0 +1,42 @@
+{
+  "n": 2,
+  "file": "0002_amend_change_qty.eml",
+  "message_id": "<0002.500299721@mail.fbdprecision.example>",
+  "category": "amend_change_qty",
+  "received_at": "2026-12-15T09:06:08+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C002",
+  "revises_order_ref": "ORD-0004",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "458/2026-27",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Sorry, need 10 units of the ThinkPad E14 Gen 5 laptop i7 16GB RAM 512GB SSD, not 5.",
+        "action": "change_qty",
+        "target_as_written": "ThinkPad E14 Gen 5 laptop i7 16GB RAM 512GB SSD",
+        "old_qty_as_written": "5",
+        "new_qty_as_written": "10",
+        "unit_as_written": "units"
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "change_qty",
+      "target_line_no": 2,
+      "sku": "E14G5-I7-16-512",
+      "old_qty": "5",
+      "new_qty": "10"
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

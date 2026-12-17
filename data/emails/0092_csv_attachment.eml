@@ -1,0 +1,33 @@
+From: Rohit Verma <purchase@delhiinfra.example>
+To: orders@javisystems.example
+Subject: Purchase Order A-3868
+Date: Tue, 15 Dec 2026 17:17:18 +0530
+Message-ID: <0092.166875719@mail.delhiinfra.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==boundary-0092=="
+
+--==boundary-0092==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Sir,
+Please find attached our purchase order A-3868. Kindly confirm and dispatch a=
+t the earliest.
+
+Thanks,
+Rohit Verma
+Delhi Infra Projects
+Mob: +91 91014 81211
+
+--==boundary-0092==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="PO_A-3868.csv"
+Content-Type: text/csv; charset="utf-8"
+MIME-Version: 1.0
+
+Uy5ObyxEZXNjcmlwdGlvbixRdWFudGl0eSxVbml0DQoxLEhQIFBybyBUb3dlciA0MDAgRzkgQ29y
+ZSBpNSAxNiBHQiA1MTJHQiBkZXNrdG9wLDUwLE5PUw0KMixLaW5nc3RvbiAzMkdCIEREUjUgZGVz
+a3RvcCBSQU0sMixOT1MNCjMsRGVsbCAxNkdCIEREUjQgRUNDIHNlcnZlciBSQU0sMTAsTk9TDQo0
+LFByb0xpYW50IE1MMzAgR2VuMTAgUGx1cyB0b3dlciBzZXJ2ZXIsMyxOT1MNCg==
+
+--==boundary-0092==--

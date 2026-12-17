@@ -1,0 +1,127 @@
+{
+  "n": 100,
+  "file": "0100_typos.eml",
+  "message_id": "<0100.959870518@mail.delhiinfra.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T17:53:11+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": "07OMICD9125H1ZG",
+    "customer_po_number": "4500088986",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "4 D-Link 8 potr gigabit desktop switch DGS-1008A",
+        "description_as_written": "D-Link 8 potr gigabit desktop switch DGS-1008A",
+        "quantity": "4",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "5 nos ProBook 440 G10 i7/16GB/1TB",
+        "description_as_written": "ProBook 440 G10 i7/16GB/1TB",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "20 pcs Dell Votsro 3520 i3 8GB 512GB",
+        "description_as_written": "Dell Votsro 3520 i3 8GB 512GB",
+        "quantity": "20",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "2 TP-Link TL-SG1008D switch",
+        "description_as_written": "TP-Link TL-SG1008D switch",
+        "quantity": "2",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "2 nos TL-SG1024D 24-port wsitch",
+        "description_as_written": "TL-SG1024D 24-port wsitch",
+        "quantity": "2",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "DGS-1008A",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "PB440G10-I7-16-1TB",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I3-8-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1008D",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

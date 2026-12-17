@@ -1,0 +1,187 @@
+{
+  "n": 83,
+  "file": "0083_xlsx_attachment.eml",
+  "message_id": "<0083.202625025@mail.hisaragro.example>",
+  "category": "xlsx_attachment",
+  "received_at": "2026-12-15T16:33:03+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": "PO-5516",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Crucial 8GB DDR4 desktop RAM | 4 | NOS",
+        "description_as_written": "Crucial 8GB DDR4 desktop RAM",
+        "quantity": "4",
+        "unit_as_written": "NOS",
+        "price_as_written": "1700.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 7,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TL-SG1024D 24-port switch | 1 | NOS",
+        "description_as_written": "TL-SG1024D 24-port switch",
+        "quantity": "1",
+        "unit_as_written": "NOS",
+        "price_as_written": "6200.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 8,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR5 4800 MHz desktop RAM Kingston | 2 | NOS",
+        "description_as_written": "16 GB DDR5 4800 MHz desktop RAM Kingston",
+        "quantity": "2",
+        "unit_as_written": "NOS",
+        "price_as_written": "4500.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 9,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial 16GB DDR5 laptop RAM | 25 | NOS",
+        "description_as_written": "Crucial 16GB DDR5 laptop RAM",
+        "quantity": "25",
+        "unit_as_written": "NOS",
+        "price_as_written": "4500.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 10,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR4 3200 MHz laptop RAM Crucial | 50 | NOS",
+        "description_as_written": "16 GB DDR4 3200 MHz laptop RAM Crucial",
+        "quantity": "50",
+        "unit_as_written": "NOS",
+        "price_as_written": "3300.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 11,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 32GB laptop memory | 20 | NOS",
+        "description_as_written": "Crucial DDR5 32GB laptop memory",
+        "quantity": "20",
+        "unit_as_written": "NOS",
+        "price_as_written": "8800.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 12,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell OptiPlex 7010 i5 16GB 512GB | 5 | NOS",
+        "description_as_written": "Dell OptiPlex 7010 i5 16GB 512GB",
+        "quantity": "5",
+        "unit_as_written": "NOS",
+        "price_as_written": "62000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 13,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 Core i5 16 GB 512GB laptop | 2 | NOS",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 Core i5 16 GB 512GB laptop",
+        "quantity": "2",
+        "unit_as_written": "NOS",
+        "price_as_written": "66000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_PO-5516.xlsx",
+          "sheet": "PO",
+          "row": 14,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR4-8-D",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR4-16-L",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I5-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I5-16-512",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

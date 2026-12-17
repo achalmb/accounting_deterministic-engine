@@ -1,0 +1,127 @@
+{
+  "n": 80,
+  "file": "0080_formal_multi.eml",
+  "message_id": "<0080.903050869@mail.panipattextiles.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T16:13:41+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C004",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Panipat Textiles Ltd",
+    "customer_gstin": null,
+    "customer_po_number": "PO-7275",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "TP-Link 24 port gigabit l2+ managed switch TL-SG3428 x 10 nos.",
+        "description_as_written": "TP-Link 24 port gigabit l2+ managed switch TL-SG3428",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Vostro 3520 i3/8GB/512GB x 1 pc",
+        "description_as_written": "Vostro 3520 i3/8GB/512GB",
+        "quantity": "1",
+        "unit_as_written": "pc",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ThinkPad T14 Gen 4 i5/16GB/512GB x 10",
+        "description_as_written": "ThinkPad T14 Gen 4 i5/16GB/512GB",
+        "quantity": "10",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell T150 16GB server x 1",
+        "description_as_written": "Dell T150 16GB server",
+        "quantity": "1",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER7206 router x 5 nos",
+        "description_as_written": "TP-Link Omada ER7206 router",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "TL-SG3428",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I3-8-512",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "T14G4-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-T150",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER7206",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

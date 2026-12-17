@@ -1,0 +1,59 @@
+{
+  "n": 113,
+  "file": "0113_unknown_items.eml",
+  "message_id": "<0113.503872733@mail.jaipurinfotech.example>",
+  "category": "unknown_items",
+  "received_at": "2026-12-15T16:44:56+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Epson L3250 printer x 3",
+        "description_as_written": "Epson L3250 printer",
+        "quantity": "3",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "A4 paper x 50",
+        "description_as_written": "A4 paper",
+        "quantity": "50",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "Epson L3250",
+    "A4 paper"
+  ]
+}

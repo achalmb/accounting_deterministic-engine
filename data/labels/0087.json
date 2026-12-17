@@ -1,0 +1,187 @@
+{
+  "n": 87,
+  "file": "0087_csv_attachment.eml",
+  "message_id": "<0087.980428452@mail.fbdprecision.example>",
+  "category": "csv_attachment",
+  "received_at": "2026-12-15T16:59:55+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C002",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Faridabad Precision Components",
+    "customer_gstin": null,
+    "customer_po_number": "425/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "TL-SG1008D 8-port switch | 5 | NOS",
+        "description_as_written": "TL-SG1008D 8-port switch",
+        "quantity": "5",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 2,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ProLiant ML30 Gen10 Plus tower server | 3 | NOS",
+        "description_as_written": "ProLiant ML30 Gen10 Plus tower server",
+        "quantity": "3",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 3,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TL-SG1024D 24-port switch | 12 | NOS",
+        "description_as_written": "TL-SG1024D 24-port switch",
+        "quantity": "12",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 4,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "EliteBook 840 G10 laptop i7 16GB RAM 512GB SSD | 10 | NOS",
+        "description_as_written": "EliteBook 840 G10 laptop i7 16GB RAM 512GB SSD",
+        "quantity": "10",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 5,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 32GB laptop memory | 100 | NOS",
+        "description_as_written": "Crucial DDR5 32GB laptop memory",
+        "quantity": "100",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 6,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell Latitude 5440 i5 16GB 512GB | 40 | NOS",
+        "description_as_written": "Dell Latitude 5440 i5 16GB 512GB",
+        "quantity": "40",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 7,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Archer AX55 wifi router | 10 | NOS",
+        "description_as_written": "Archer AX55 wifi router",
+        "quantity": "10",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 8,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell Latitude 5440 Core i7 16 GB 512GB laptop | 20 | NOS",
+        "description_as_written": "Dell Latitude 5440 Core i7 16 GB 512GB laptop",
+        "quantity": "20",
+        "unit_as_written": "NOS",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_425-2026-27.csv",
+          "sheet": null,
+          "row": 9,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "TL-SG1008D",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "ML30-G10P",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "40",
+      "unit": "nos"
+    },
+    {
+      "sku": "ARCHER-AX55",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I7-16-512",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

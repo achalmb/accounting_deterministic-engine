@@ -1,0 +1,67 @@
+{
+  "n": 33,
+  "file": "0033_repeat_order.eml",
+  "message_id": "<0033.495430792@mail.sonipatdata.example>",
+  "category": "repeat_order",
+  "received_at": "2026-12-15T11:22:00+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C005",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Same as last time please",
+        "description_as_written": "Crucial 32GB DDR5 4800MHz Laptop Memory",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0010"
+        }
+      },
+      {
+        "source_text": "Same as last time please",
+        "description_as_written": "TP-Link Omada ER605 Gigabit VPN Router",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "repeat",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": "ORD-0010"
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

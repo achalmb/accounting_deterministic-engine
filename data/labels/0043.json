@@ -1,0 +1,42 @@
+{
+  "n": 43,
+  "file": "0043_cancellation.eml",
+  "message_id": "<0043.363202977@mail.panipattextiles.example>",
+  "category": "cancellation",
+  "received_at": "2026-12-15T12:20:49+05:30",
+  "expected_priority": 0,
+  "expected_intent": "cancellation",
+  "expected_customer_id": "C004",
+  "revises_order_ref": "ORD-0008",
+  "extracted": {
+    "intent": "cancellation",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "265/2026-27",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Please cancel PO 265/2026-27 entirely, the project is on hold.",
+        "action": "cancel_order",
+        "target_as_written": null,
+        "old_qty_as_written": null,
+        "new_qty_as_written": null,
+        "unit_as_written": null
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "cancel_order",
+      "target_line_no": null,
+      "sku": null,
+      "old_qty": null,
+      "new_qty": null
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,69 @@
+{
+  "n": 20,
+  "file": "0020_unknown_sender.eml",
+  "message_id": "<0020.693877361@mail.balajitraders.example>",
+  "category": "unknown_sender",
+  "received_at": "2026-12-15T10:23:54+05:30",
+  "expected_priority": 2,
+  "expected_intent": "order",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Shree Balaji Traders",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "16 GB DDR4 3200 MHz SODIMM RAM Kingston x 100 nos.",
+        "description_as_written": "16 GB DDR4 3200 MHz SODIMM RAM Kingston",
+        "quantity": "100",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "MikroTik hEX RB750Gr3 router x 5 pcs",
+        "description_as_written": "MikroTik hEX RB750Gr3 router",
+        "quantity": "5",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "RB750GR3",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "customer_unresolved"
+  ],
+  "expected_held": []
+}

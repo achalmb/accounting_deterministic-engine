@@ -1,0 +1,147 @@
+{
+  "n": 77,
+  "file": "0077_formal_multi.eml",
+  "message_id": "<0077.852528635@mail.jaipurinfotech.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T15:52:08+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": "A-1018",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Vostro 3520 laptop i5 16GB RAM 512GB SSD - 20 units",
+        "description_as_written": "Vostro 3520 laptop i5 16GB RAM 512GB SSD",
+        "quantity": "20",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell R250 16GB server - 4 nos.",
+        "description_as_written": "Dell R250 16GB server",
+        "quantity": "4",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 i7 16GB 512GB - 2 units",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 i7 16GB 512GB",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Samsung 64GB DDR4 ECC registered server RAM - 10 nos.",
+        "description_as_written": "Samsung 64GB DDR4 ECC registered server RAM",
+        "quantity": "10",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Latitude 5440 i5/8GB/512GB - 1 nos",
+        "description_as_written": "Latitude 5440 i5/8GB/512GB",
+        "quantity": "1",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston DDR5 16GB desktop memory - 25 pcs",
+        "description_as_written": "Kingston DDR5 16GB desktop memory",
+        "quantity": "25",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "VOS3520-I5-16-512",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-R250",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "SAM-RDIMM-64",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "LAT5440-I5-8-512",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "25",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

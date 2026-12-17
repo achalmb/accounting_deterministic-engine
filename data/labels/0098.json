@@ -1,0 +1,107 @@
+{
+  "n": 98,
+  "file": "0098_typos.eml",
+  "message_id": "<0098.380236885@mail.noidasoft.example>",
+  "category": "typos",
+  "received_at": "2026-12-15T17:46:08+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": "963/2026-27",
+    "requested_delivery": "within 3 days",
+    "items": [
+      {
+        "source_text": "Kingston 16GB DDR5 destkop RAM : 50 pcs",
+        "description_as_written": "Kingston 16GB DDR5 destkop RAM",
+        "quantity": "50",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Vostro 3520 i3/8GB/512GB : 10",
+        "description_as_written": "Vostro 3520 i3/8GB/512GB",
+        "quantity": "10",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kignston 8GB DDR4 laptop RAM : 4 pcs",
+        "description_as_written": "Kignston 8GB DDR4 laptop RAM",
+        "quantity": "4",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER605 router : 1 unit",
+        "description_as_written": "TP-Link Omada ER605 router",
+        "quantity": "1",
+        "unit_as_written": "unit",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "VOS3520-I3-8-512",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-L",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "1",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,42 @@
+{
+  "n": 66,
+  "file": "0066_amend_add_remove.eml",
+  "message_id": "<0066.550773824@mail.panipattextiles.example>",
+  "category": "amend_add_remove",
+  "received_at": "2026-12-15T14:47:18+05:30",
+  "expected_priority": 0,
+  "expected_intent": "amendment",
+  "expected_customer_id": "C004",
+  "revises_order_ref": "ORD-0007",
+  "extracted": {
+    "intent": "amendment",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "PO-1158",
+    "requested_delivery": null,
+    "items": [],
+    "changes": [
+      {
+        "source_text": "Drop the PowerEdge R250 rack server, we don't need it now.",
+        "action": "remove_item",
+        "target_as_written": "PowerEdge R250 rack server",
+        "old_qty_as_written": null,
+        "new_qty_as_written": null,
+        "unit_as_written": null
+      }
+    ],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [
+    {
+      "action": "remove_item",
+      "target_line_no": 2,
+      "sku": "PE-R250",
+      "old_qty": "4",
+      "new_qty": null
+    }
+  ],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,127 @@
+{
+  "n": 62,
+  "file": "0062_formal_multi.eml",
+  "message_id": "<0062.211614410@mail.jaipurinfotech.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T14:30:38+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": "4500035242",
+    "requested_delivery": "next week",
+    "items": [
+      {
+        "source_text": "Crucial DDR5 32GB desktop memory : 20 units",
+        "description_as_written": "Crucial DDR5 32GB desktop memory",
+        "quantity": "20",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "C9200L-48T-4G 48-port switch : 10",
+        "description_as_written": "C9200L-48T-4G 48-port switch",
+        "quantity": "10",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TL-SG1024D 24-port switch : 4 nos",
+        "description_as_written": "TL-SG1024D 24-port switch",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Netgear Nighthawk RAX50 Wi-Fi 6 router : 3 pcs",
+        "description_as_written": "Netgear Nighthawk RAX50 Wi-Fi 6 router",
+        "quantity": "3",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link Omada ER7206 router : 2 units",
+        "description_as_written": "TP-Link Omada ER7206 router",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR5-32-D",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "C9200L-48T-4G",
+      "qty": "10",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "RAX50",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER7206",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

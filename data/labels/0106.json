@@ -1,0 +1,47 @@
+{
+  "n": 106,
+  "file": "0106_paragraph_order.eml",
+  "message_id": "<0106.546134495@mail.jaipurinfotech.example>",
+  "category": "paragraph_order",
+  "received_at": "2026-12-15T13:07:29+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Latitude 5440 i5, 16GB RAM, 512GB SSD - 10 nos",
+        "description_as_written": "Latitude 5440 i5, 16GB RAM, 512GB SSD",
+        "quantity": "10",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "10",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

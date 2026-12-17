@@ -1,0 +1,49 @@
+{
+  "n": 107,
+  "file": "0107_paragraph_order.eml",
+  "message_id": "<0107.315837882@mail.delhiinfra.example>",
+  "category": "paragraph_order",
+  "received_at": "2026-12-15T09:33:04+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "2 dozen Kingston 16 GB DDR4 laptop RAM at Rs 3100 each",
+        "description_as_written": "Kingston 16 GB DDR4 laptop RAM",
+        "quantity": "2",
+        "unit_as_written": "dozen",
+        "price_as_written": "3100",
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "24",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "price_differs_from_list"
+  ],
+  "expected_held": []
+}

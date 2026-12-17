@@ -1,0 +1,147 @@
+{
+  "n": 54,
+  "file": "0054_formal_multi.eml",
+  "message_id": "<0054.459722166@mail.noidasoft.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T13:28:04+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": "PO-6280",
+    "requested_delivery": "next week",
+    "items": [
+      {
+        "source_text": "Qty 100 units - Crucial DDR4 16GB laptop memory",
+        "description_as_written": "Crucial DDR4 16GB laptop memory",
+        "quantity": "100",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 5 nos. - Lenovo ThinkCentre M70t Gen 4 i5 16GB 512GB",
+        "description_as_written": "Lenovo ThinkCentre M70t Gen 4 i5 16GB 512GB",
+        "quantity": "5",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 12 nos. - TL-SG1016D 16-port switch",
+        "description_as_written": "TL-SG1016D 16-port switch",
+        "quantity": "12",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 5 - Dell OptiPlex 7010 Core i7 16 GB 512GB desktop",
+        "description_as_written": "Dell OptiPlex 7010 Core i7 16 GB 512GB desktop",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 50 nos. - 16 GB DDR4 ECC server memory Dell",
+        "description_as_written": "16 GB DDR4 ECC server memory Dell",
+        "quantity": "50",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 5 units - Cisco RV340 router",
+        "description_as_written": "Cisco RV340 router",
+        "quantity": "5",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR4-16-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I5-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1016D",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I7-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "DELL-ECC-16",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "RV340",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

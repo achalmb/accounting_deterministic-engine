@@ -1,0 +1,127 @@
+{
+  "n": 97,
+  "file": "0097_formal_html.eml",
+  "message_id": "<0097.413184748@mail.noidasoft.example>",
+  "category": "formal_html",
+  "received_at": "2026-12-15T17:38:35+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": "PO-1606",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Crucial 32GB DDR5 SODIMM RAM - 50 pcs",
+        "description_as_written": "Crucial 32GB DDR5 SODIMM RAM",
+        "quantity": "50",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Kingston DDR4 16GB SODIMM memory - 4 nos",
+        "description_as_written": "Kingston DDR4 16GB SODIMM memory",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR5 4800 MHz desktop RAM Kingston - 100 units",
+        "description_as_written": "16 GB DDR5 4800 MHz desktop RAM Kingston",
+        "quantity": "100",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "PowerEdge T150 tower server - 4 nos",
+        "description_as_written": "PowerEdge T150 tower server",
+        "quantity": "4",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "16 GB DDR4 ECC server memory Dell - 100",
+        "description_as_written": "16 GB DDR4 ECC server memory Dell",
+        "quantity": "100",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR5-16-D",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-T150",
+      "qty": "4",
+      "unit": "nos"
+    },
+    {
+      "sku": "DELL-ECC-16",
+      "qty": "100",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

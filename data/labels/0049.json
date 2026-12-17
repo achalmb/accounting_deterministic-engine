@@ -1,0 +1,107 @@
+{
+  "n": 49,
+  "file": "0049_word_numbers.eml",
+  "message_id": "<0049.681479730@mail.fbdprecision.example>",
+  "category": "word_numbers",
+  "received_at": "2026-12-15T12:48:44+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C002",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Faridabad Precision Components",
+    "customer_gstin": null,
+    "customer_po_number": "4500015958",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Qty half dozen - Dell R550 32GB server",
+        "description_as_written": "Dell R550 32GB server",
+        "quantity": "0.5",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty five pcs - GS308 8-port switch",
+        "description_as_written": "GS308 8-port switch",
+        "quantity": "5",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty a dozen - ThinkCentre M70t Gen 4 i5/16GB/512GB",
+        "description_as_written": "ThinkCentre M70t Gen 4 i5/16GB/512GB",
+        "quantity": "1",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 3 dozen - HP Pro Tower 400 G9 i3 8GB 512GB",
+        "description_as_written": "HP Pro Tower 400 G9 i3 8GB 512GB",
+        "quantity": "3",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "PE-R550",
+      "qty": "6",
+      "unit": "nos"
+    },
+    {
+      "sku": "GS308",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I5-16-512",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "36",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

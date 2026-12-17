@@ -1,0 +1,107 @@
+{
+  "n": 19,
+  "file": "0019_formal_multi.eml",
+  "message_id": "<0019.192755745@mail.gurugramtech.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T10:22:27+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Gurugram Tech Solutions Pvt Ltd",
+    "customer_gstin": null,
+    "customer_po_number": "4500043586",
+    "requested_delivery": "by Friday",
+    "items": [
+      {
+        "source_text": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop : 1",
+        "description_as_written": "Lenovo ThinkPad E14 Gen 5 Core i7 16 GB 512GB laptop",
+        "quantity": "1",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "32 GB DDR5 4800 MHz laptop RAM Crucial : 25 nos.",
+        "description_as_written": "32 GB DDR5 4800 MHz laptop RAM Crucial",
+        "quantity": "25",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "EliteBook 840 G10 i7/16GB/512GB : 25 pcs",
+        "description_as_written": "EliteBook 840 G10 i7/16GB/512GB",
+        "quantity": "25",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco RV340 router : 10 pcs",
+        "description_as_written": "Cisco RV340 router",
+        "quantity": "10",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "E14G5-I7-16-512",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "RV340",
+      "qty": "10",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

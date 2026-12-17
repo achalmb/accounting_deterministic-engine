@@ -1,0 +1,87 @@
+{
+  "n": 22,
+  "file": "0022_multi_item_sentence.eml",
+  "message_id": "<0022.108556837@mail.delhiinfra.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T10:30:07+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": "4500094599",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "100 pcs 32 GB DDR5 4800 MHz desktop RAM Kingston",
+        "description_as_written": "32 GB DDR5 4800 MHz desktop RAM Kingston",
+        "quantity": "100",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "12 nos TL-SG1024D 24-port switch",
+        "description_as_written": "TL-SG1024D 24-port switch",
+        "quantity": "12",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "GS308 8-port switch 2 units",
+        "description_as_written": "GS308 8-port switch",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-32-D",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1024D",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "GS308",
+      "qty": "2",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

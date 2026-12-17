@@ -1,0 +1,66 @@
+{
+  "n": 104,
+  "file": "0104_paragraph_order.eml",
+  "message_id": "<0104.707996364@mail.hisaragro.example>",
+  "category": "paragraph_order",
+  "received_at": "2026-12-15T17:54:23+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C006",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Hisar Agro Industries",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "around twenty i5 Latitude laptops (16 gig ram, 512 ssd)",
+        "description_as_written": "i5 Latitude laptops (16 gig ram, 512 ssd)",
+        "quantity": "20",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "a couple of HP ProBook 440 i5",
+        "description_as_written": "HP ProBook 440 i5",
+        "quantity": null,
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "LAT5440-I5-16-512",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "qty_ambiguous"
+  ],
+  "expected_held": [
+    "HP ProBook 440 i5"
+  ]
+}

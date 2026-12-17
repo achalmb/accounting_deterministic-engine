@@ -1,0 +1,167 @@
+{
+  "n": 95,
+  "file": "0095_csv_attachment.eml",
+  "message_id": "<0095.240346956@mail.sonipatdata.example>",
+  "category": "csv_attachment",
+  "received_at": "2026-12-15T17:32:17+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C005",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Sonipat Data Services",
+    "customer_gstin": null,
+    "customer_po_number": "4500090698",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "TP-Link ER605 router | 1 | NOS",
+        "description_as_written": "TP-Link ER605 router",
+        "quantity": "1",
+        "unit_as_written": "NOS",
+        "price_as_written": "6500.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 2,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TL-SG3428 24-port switch | 1 | NOS",
+        "description_as_written": "TL-SG3428 24-port switch",
+        "quantity": "1",
+        "unit_as_written": "NOS",
+        "price_as_written": "15500.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 3,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "EliteBook 840 G10 i7/16GB/512GB | 2 | NOS",
+        "description_as_written": "EliteBook 840 G10 i7/16GB/512GB",
+        "quantity": "2",
+        "unit_as_written": "NOS",
+        "price_as_written": "105000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 4,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Pro Tower 400 G9 i3/8GB/512GB | 50 | NOS",
+        "description_as_written": "Pro Tower 400 G9 i3/8GB/512GB",
+        "quantity": "50",
+        "unit_as_written": "NOS",
+        "price_as_written": "42000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 5,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "ThinkCentre M70t Gen 4 desktop i7 16GB RAM 1TB SSD | 20 | NOS",
+        "description_as_written": "ThinkCentre M70t Gen 4 desktop i7 16GB RAM 1TB SSD",
+        "quantity": "20",
+        "unit_as_written": "NOS",
+        "price_as_written": "74000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 6,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco ISR 1111 router | 3 | NOS",
+        "description_as_written": "Cisco ISR 1111 router",
+        "quantity": "3",
+        "unit_as_written": "NOS",
+        "price_as_written": "95000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 7,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Dell R550 32GB server | 3 | NOS",
+        "description_as_written": "Dell R550 32GB server",
+        "quantity": "3",
+        "unit_as_written": "NOS",
+        "price_as_written": "385000.00",
+        "source_ref": {
+          "kind": "attachment",
+          "attachment": "PO_4500090698.csv",
+          "sheet": null,
+          "row": 8,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "ER605",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG3428",
+      "qty": "1",
+      "unit": "nos"
+    },
+    {
+      "sku": "EB840G10-I7-16-512",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "HP400G9-I3-8-512",
+      "qty": "50",
+      "unit": "nos"
+    },
+    {
+      "sku": "M70T-I7-16-1TB",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "C1111-4P",
+      "qty": "3",
+      "unit": "nos"
+    },
+    {
+      "sku": "PE-R550",
+      "qty": "3",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

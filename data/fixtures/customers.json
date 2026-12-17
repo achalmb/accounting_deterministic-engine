@@ -1,0 +1,114 @@
+[
+  {
+    "id": "C001",
+    "name": "Gurugram Tech Solutions Pvt Ltd",
+    "gstin": "06EXDCG8935C1ZA",
+    "state_code": "06",
+    "sender_emails": [
+      "purchase@gurugramtech.example",
+      "ankit.sharma@gurugramtech.example"
+    ],
+    "billing_address": "Gurugram Tech Solutions Pvt Ltd, Plot 217, Sector 3",
+    "shipping_address": "Gurugram Tech Solutions Pvt Ltd, IT Department, Gate 1"
+  },
+  {
+    "id": "C002",
+    "name": "Faridabad Precision Components",
+    "gstin": "06GHQCF9863A1ZS",
+    "state_code": "06",
+    "sender_emails": [
+      "it@fbdprecision.example"
+    ],
+    "billing_address": "Faridabad Precision Components, Plot 288, Sector 13",
+    "shipping_address": "Faridabad Precision Components, IT Department, Gate 5"
+  },
+  {
+    "id": "C003",
+    "name": "Karnal Public School",
+    "gstin": "06HOSFK4557Z1ZV",
+    "state_code": "06",
+    "sender_emails": [
+      "admin@karnalpublicschool.example",
+      "it.head@karnalpublicschool.example"
+    ],
+    "billing_address": "Karnal Public School, Plot 4, Sector 49",
+    "shipping_address": "Karnal Public School, IT Department, Gate 2"
+  },
+  {
+    "id": "C004",
+    "name": "Panipat Textiles Ltd",
+    "gstin": "06KIEFP3527Y1ZN",
+    "state_code": "06",
+    "sender_emails": [
+      "procurement@panipattextiles.example"
+    ],
+    "billing_address": "Panipat Textiles Ltd, Plot 173, Sector 7",
+    "shipping_address": "Panipat Textiles Ltd, IT Department, Gate 1"
+  },
+  {
+    "id": "C005",
+    "name": "Sonipat Data Services",
+    "gstin": "06DLLFS9891I1ZN",
+    "state_code": "06",
+    "sender_emails": [
+      "infra@sonipatdata.example"
+    ],
+    "billing_address": "Sonipat Data Services, Plot 23, Sector 47",
+    "shipping_address": "Sonipat Data Services, IT Department, Gate 4"
+  },
+  {
+    "id": "C006",
+    "name": "Hisar Agro Industries",
+    "gstin": "06MCRCH4803U1ZA",
+    "state_code": "06",
+    "sender_emails": [
+      "purchase@hisaragro.example"
+    ],
+    "billing_address": "Hisar Agro Industries, Plot 186, Sector 37",
+    "shipping_address": "Hisar Agro Industries, IT Department, Gate 2"
+  },
+  {
+    "id": "C007",
+    "name": "Noida Software Park LLP",
+    "gstin": "09BVHCN4741C1ZC",
+    "state_code": "09",
+    "sender_emails": [
+      "purchase@noidasoft.example"
+    ],
+    "billing_address": "Noida Software Park LLP, Plot 120, Sector 56",
+    "shipping_address": "Noida Software Park LLP, IT Department, Gate 1"
+  },
+  {
+    "id": "C008",
+    "name": "Chandigarh Analytics Pvt Ltd",
+    "gstin": "04IOUFC5977F1ZZ",
+    "state_code": "04",
+    "sender_emails": [
+      "procurement@chdanalytics.example"
+    ],
+    "billing_address": "Chandigarh Analytics Pvt Ltd, Plot 190, Sector 23",
+    "shipping_address": "Chandigarh Analytics Pvt Ltd, IT Department, Gate 2"
+  },
+  {
+    "id": "C009",
+    "name": "Jaipur Infotech",
+    "gstin": "08WVUFJ1169T1ZF",
+    "state_code": "08",
+    "sender_emails": [
+      "stores@jaipurinfotech.example"
+    ],
+    "billing_address": "Jaipur Infotech, Plot 88, Sector 35",
+    "shipping_address": "Jaipur Infotech, IT Department, Gate 2"
+  },
+  {
+    "id": "C010",
+    "name": "Delhi Infra Projects",
+    "gstin": "07OMICD9125H1ZG",
+    "state_code": "07",
+    "sender_emails": [
+      "purchase@delhiinfra.example"
+    ],
+    "billing_address": "Delhi Infra Projects, Plot 167, Sector 54",
+    "shipping_address": "Delhi Infra Projects, IT Department, Gate 1"
+  }
+]

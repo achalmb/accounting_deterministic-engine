@@ -1,0 +1,36 @@
+From: Manish Dahiya <infra@sonipatdata.example>
+To: orders@javisystems.example
+Subject: Purchase Order 4500090698
+Date: Tue, 15 Dec 2026 17:32:17 +0530
+Message-ID: <0095.240346956@mail.sonipatdata.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==boundary-0095=="
+
+--==boundary-0095==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Sir,
+Please find attached our purchase order 4500090698. Kindly confirm and dispat=
+ch at the earliest.
+
+Regards,
+Manish Dahiya
+Sonipat Data Services
+Mob: +91 99751 21725
+
+--==boundary-0095==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="PO_4500090698.csv"
+Content-Type: text/csv; charset="utf-8"
+MIME-Version: 1.0
+
+U3IgTm8sSXRlbSBEZXNjcmlwdGlvbixRdHksVU9NLFJhdGUNCjEsVFAtTGluayBFUjYwNSByb3V0
+ZXIsMSxOT1MsNjUwMC4wMA0KMixUTC1TRzM0MjggMjQtcG9ydCBzd2l0Y2gsMSxOT1MsMTU1MDAu
+MDANCjMsRWxpdGVCb29rIDg0MCBHMTAgaTcvMTZHQi81MTJHQiwyLE5PUywxMDUwMDAuMDANCjQs
+UHJvIFRvd2VyIDQwMCBHOSBpMy84R0IvNTEyR0IsNTAsTk9TLDQyMDAwLjAwDQo1LFRoaW5rQ2Vu
+dHJlIE03MHQgR2VuIDQgZGVza3RvcCBpNyAxNkdCIFJBTSAxVEIgU1NELDIwLE5PUyw3NDAwMC4w
+MA0KNixDaXNjbyBJU1IgMTExMSByb3V0ZXIsMyxOT1MsOTUwMDAuMDANCjcsRGVsbCBSNTUwIDMy
+R0Igc2VydmVyLDMsTk9TLDM4NTAwMC4wMA0K
+
+--==boundary-0095==--

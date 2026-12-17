@@ -1,0 +1,127 @@
+{
+  "n": 24,
+  "file": "0024_word_numbers.eml",
+  "message_id": "<0024.315469014@mail.delhiinfra.example>",
+  "category": "word_numbers",
+  "received_at": "2026-12-15T10:34:51+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C010",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Delhi Infra Projects",
+    "customer_gstin": null,
+    "customer_po_number": "122/2026-27",
+    "requested_delivery": "by 20 Dec",
+    "items": [
+      {
+        "source_text": "Qty 2 dozen - 64 GB DDR4 ECC registered server memory Samsung",
+        "description_as_written": "64 GB DDR4 ECC registered server memory Samsung",
+        "quantity": "2",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty 3 dozen - TL-SG1016D 16-port switch",
+        "description_as_written": "TL-SG1016D 16-port switch",
+        "quantity": "3",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty twenty five nos. - Crucial DDR5 32GB laptop memory",
+        "description_as_written": "Crucial DDR5 32GB laptop memory",
+        "quantity": "25",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty five nos - OptiPlex 7010 desktop i7 16GB RAM 512GB SSD",
+        "description_as_written": "OptiPlex 7010 desktop i7 16GB RAM 512GB SSD",
+        "quantity": "5",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Qty half dozen - Kingston 8GB DDR4 laptop RAM",
+        "description_as_written": "Kingston 8GB DDR4 laptop RAM",
+        "quantity": "0.5",
+        "unit_as_written": "dozen",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "SAM-RDIMM-64",
+      "qty": "24",
+      "unit": "nos"
+    },
+    {
+      "sku": "TL-SG1016D",
+      "qty": "36",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-L",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "OPT7010-I7-16-512",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-L",
+      "qty": "6",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

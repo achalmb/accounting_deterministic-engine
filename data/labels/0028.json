@@ -1,0 +1,47 @@
+{
+  "n": 28,
+  "file": "0028_one_liner.eml",
+  "message_id": "<0028.426320130@mail.noidasoft.example>",
+  "category": "one_liner",
+  "received_at": "2026-12-15T11:08:52+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": "A-7367",
+    "requested_delivery": "Urgent",
+    "items": [
+      {
+        "source_text": "5 nos. Lenovo ThinkPad T14 Gen 4 i5 16GB 512GB",
+        "description_as_written": "Lenovo ThinkPad T14 Gen 4 i5 16GB 512GB",
+        "quantity": "5",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "T14G4-I5-16-512",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

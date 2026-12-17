@@ -1,0 +1,69 @@
+{
+  "n": 78,
+  "file": "0078_unknown_sender.eml",
+  "message_id": "<0078.499960213@mail.vertexinteriors.example>",
+  "category": "unknown_sender",
+  "received_at": "2026-12-15T15:54:14+05:30",
+  "expected_priority": 2,
+  "expected_intent": "order",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Vertex Interiors",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "CBS250-24T-4G 24-port switch - 12 nos.",
+        "description_as_written": "CBS250-24T-4G 24-port switch",
+        "quantity": "12",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Cisco CBS350-24P-4G switch - 1 nos",
+        "description_as_written": "Cisco CBS350-24P-4G switch",
+        "quantity": "1",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CBS250-24T-4G",
+      "qty": "12",
+      "unit": "nos"
+    },
+    {
+      "sku": "CBS350-24P-4G",
+      "qty": "1",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "customer_unresolved"
+  ],
+  "expected_held": []
+}

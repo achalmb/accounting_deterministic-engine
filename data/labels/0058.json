@@ -1,0 +1,89 @@
+{
+  "n": 58,
+  "file": "0058_unknown_sender.eml",
+  "message_id": "<0058.504022022@mail.ludhianahosiery.example>",
+  "category": "unknown_sender",
+  "received_at": "2026-12-15T13:50:20+05:30",
+  "expected_priority": 2,
+  "expected_intent": "order",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Ludhiana Hosiery Works",
+    "customer_gstin": "03MHRFL5269Y1ZA",
+    "customer_po_number": "4500083731",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "25 nos. 16 GB DDR4 3200 MHz SODIMM RAM Kingston",
+        "description_as_written": "16 GB DDR4 3200 MHz SODIMM RAM Kingston",
+        "quantity": "25",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "100 nos. Crucial 16GB DDR5 SODIMM RAM",
+        "description_as_written": "Crucial 16GB DDR5 SODIMM RAM",
+        "quantity": "100",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "4 units 8 GB DDR4 3200 MHz desktop RAM Kingston",
+        "description_as_written": "8 GB DDR4 3200 MHz desktop RAM Kingston",
+        "quantity": "4",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR4-16-L",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-16-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "KIN-DDR4-8-D",
+      "qty": "4",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "customer_unresolved"
+  ],
+  "expected_held": []
+}

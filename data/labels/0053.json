@@ -1,0 +1,90 @@
+{
+  "n": 53,
+  "file": "0053_unknown_sender.eml",
+  "message_id": "<0053.110302352@mail.apexcold.example>",
+  "category": "unknown_sender",
+  "received_at": "2026-12-15T13:27:55+05:30",
+  "expected_priority": 2,
+  "expected_intent": "order",
+  "expected_customer_id": null,
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Apex Cold Storage",
+    "customer_gstin": "09LIZFA6502C1ZA",
+    "customer_po_number": "4500017355",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Kingston DDR5 16GB SODIMM memory : 100 nos",
+        "description_as_written": "Kingston DDR5 16GB SODIMM memory",
+        "quantity": "100",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "Crucial DDR5 32GB desktop memory : 100 nos",
+        "description_as_written": "Crucial DDR5 32GB desktop memory",
+        "quantity": "100",
+        "unit_as_written": "nos",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "MikroTik RB750Gr3 router : 5 nos.",
+        "description_as_written": "MikroTik RB750Gr3 router",
+        "quantity": "5",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "KIN-DDR5-16-L",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "CRU-DDR5-32-D",
+      "qty": "100",
+      "unit": "nos"
+    },
+    {
+      "sku": "RB750GR3",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [
+    "customer_unresolved",
+    "gstin_invalid"
+  ],
+  "expected_held": []
+}

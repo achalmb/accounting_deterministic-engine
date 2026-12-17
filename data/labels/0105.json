@@ -1,0 +1,59 @@
+{
+  "n": 105,
+  "file": "0105_paragraph_order.eml",
+  "message_id": "<0105.768345826@mail.noidasoft.example>",
+  "category": "paragraph_order",
+  "received_at": "2026-12-15T11:01:26+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C007",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Noida Software Park LLP",
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Dell Latitude 5440 i5 16GB 512GB",
+        "description_as_written": "Dell Latitude 5440 i5 16GB 512GB",
+        "quantity": null,
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link TL-SG1024D",
+        "description_as_written": "TP-Link TL-SG1024D",
+        "quantity": null,
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": [
+    "Dell Latitude 5440 i5 16GB 512GB",
+    "TP-Link TL-SG1024D"
+  ]
+}

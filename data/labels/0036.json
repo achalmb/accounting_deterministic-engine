@@ -1,0 +1,87 @@
+{
+  "n": 36,
+  "file": "0036_multi_item_sentence.eml",
+  "message_id": "<0036.929587172@mail.jaipurinfotech.example>",
+  "category": "multi_item_sentence",
+  "received_at": "2026-12-15T11:50:54+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C009",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Jaipur Infotech",
+    "customer_gstin": null,
+    "customer_po_number": "289/2026-27",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "2 units of 32 GB DDR4 ECC registered server memory Samsung",
+        "description_as_written": "32 GB DDR4 ECC registered server memory Samsung",
+        "quantity": "2",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "TP-Link ER605 router 5",
+        "description_as_written": "TP-Link ER605 router",
+        "quantity": "5",
+        "unit_as_written": null,
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP ProBook 440 G10 i7 16GB 1TB 20 units",
+        "description_as_written": "HP ProBook 440 G10 i7 16GB 1TB",
+        "quantity": "20",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "SAM-RDIMM-32",
+      "qty": "2",
+      "unit": "nos"
+    },
+    {
+      "sku": "ER605",
+      "qty": "5",
+      "unit": "nos"
+    },
+    {
+      "sku": "PB440G10-I7-16-1TB",
+      "qty": "20",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,25 @@
+{
+  "n": 7,
+  "file": "0007_out_of_office.eml",
+  "message_id": "<0007.292569534@mail.gurugramtech.example>",
+  "category": "out_of_office",
+  "received_at": "2026-12-15T09:19:06+05:30",
+  "expected_priority": 3,
+  "expected_intent": "other",
+  "expected_customer_id": "C001",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "other",
+    "customer_name": null,
+    "customer_gstin": null,
+    "customer_po_number": null,
+    "requested_delivery": null,
+    "items": [],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}

@@ -1,0 +1,87 @@
+{
+  "n": 29,
+  "file": "0029_formal_multi.eml",
+  "message_id": "<0029.894113665@mail.fbdprecision.example>",
+  "category": "formal_multi",
+  "received_at": "2026-12-15T11:10:11+05:30",
+  "expected_priority": 1,
+  "expected_intent": "order",
+  "expected_customer_id": "C002",
+  "revises_order_ref": null,
+  "extracted": {
+    "intent": "order",
+    "customer_name": "Faridabad Precision Components",
+    "customer_gstin": "06GHQCF9863A1ZS",
+    "customer_po_number": "4500057472",
+    "requested_delivery": null,
+    "items": [
+      {
+        "source_text": "Crucial DDR4 8GB desktop memory : 25 units",
+        "description_as_written": "Crucial DDR4 8GB desktop memory",
+        "quantity": "25",
+        "unit_as_written": "units",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "64 GB DDR4 ECC registered server memory Samsung : 20 nos.",
+        "description_as_written": "64 GB DDR4 ECC registered server memory Samsung",
+        "quantity": "20",
+        "unit_as_written": "nos.",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      },
+      {
+        "source_text": "HP ProBook 440 G10 Core i7 16 GB 1TB laptop : 5 pcs",
+        "description_as_written": "HP ProBook 440 G10 Core i7 16 GB 1TB laptop",
+        "quantity": "5",
+        "unit_as_written": "pcs",
+        "price_as_written": null,
+        "source_ref": {
+          "kind": "body",
+          "attachment": null,
+          "sheet": null,
+          "row": null,
+          "page": null,
+          "order_ref": null
+        }
+      }
+    ],
+    "changes": [],
+    "notes": null
+  },
+  "expected_lines": [
+    {
+      "sku": "CRU-DDR4-8-D",
+      "qty": "25",
+      "unit": "nos"
+    },
+    {
+      "sku": "SAM-RDIMM-64",
+      "qty": "20",
+      "unit": "nos"
+    },
+    {
+      "sku": "PB440G10-I7-16-1TB",
+      "qty": "5",
+      "unit": "nos"
+    }
+  ],
+  "expected_changes": [],
+  "expected_flags": [],
+  "expected_held": []
+}
